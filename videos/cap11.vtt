@@ -1,0 +1,62 @@
+WEBVTT
+
+1
+00:00:03.000 --> 00:00:07.536
+Capítulo once. Conectar el repositorio.
+
+2
+00:00:07.986 --> 00:00:14.578
+Para que los agentes escriban en GitHub, el proyecto necesita un token. Se recomienda un
+
+3
+00:00:14.578 --> 00:00:18.474
+token de grano fino, limitado a un solo repositorio.
+
+4
+00:00:18.924 --> 00:00:25.581
+En los permisos del repositorio, Contents va en lectura y escritura. Metadata queda en
+
+5
+00:00:25.581 --> 00:00:27.516
+lectura: GitHub lo exige.
+
+6
+00:00:27.966 --> 00:00:33.987
+Con el token listo, Adriana, la administradora, abre el proyecto y usa Conectar
+
+7
+00:00:33.987 --> 00:00:34.902
+repositorio.
+
+8
+00:00:35.352 --> 00:00:40.752
+Escribe el enlace del repositorio y pega el token, que se guarda cifrado.
+
+9
+00:00:41.202 --> 00:00:47.740
+La casilla de abajo sube de una vez los documentos aprobados que esperaban en Aracne, en
+
+10
+00:00:47.740 --> 00:00:49.746
+un solo commit. Conectamos.
+
+11
+00:00:50.196 --> 00:00:56.427
+Aracne comprueba que el token llega al repositorio y hace el commit. El proyecto ya no
+
+12
+00:00:56.427 --> 00:00:57.948
+dice sin repositorio.
+
+13
+00:00:58.398 --> 00:01:04.713
+En la pestaña Repositorio se navega como en GitHub. En docs están los documentos
+
+14
+00:01:04.713 --> 00:01:05.502
+aprobados.
+
+15
+00:01:05.952 --> 00:01:10.536
+Cada archivo se lee aquí mismo, con su historial de commits.
+

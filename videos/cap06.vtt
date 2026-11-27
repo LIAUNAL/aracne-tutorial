@@ -1,0 +1,66 @@
+WEBVTT
+
+1
+00:00:03.000 --> 00:00:07.704
+Capítulo seis. Configuración del proyecto.
+
+2
+00:00:08.154 --> 00:00:14.638
+Cada proyecto tiene sus propios ajustes, en Configuración. Están agrupados por tema y
+
+3
+00:00:14.638 --> 00:00:16.698
+escritos en lenguaje claro.
+
+4
+00:00:17.148 --> 00:00:23.783
+Primero, la revisión de cambios. Los revisores se llaman doctores: este proyecto tiene
+
+5
+00:00:23.783 --> 00:00:28.644
+dos, y cada uno puede revisar todo, unas épicas o una etiqueta.
+
+6
+00:00:29.094 --> 00:00:35.214
+Cada ajuste trae, aparte, su detalle técnico, para el equipo que lo necesita.
+
+7
+00:00:35.664 --> 00:00:41.538
+Revisar solo hace que los doctores empiecen a revisar cada cambio nuevo sin que nadie lo
+
+8
+00:00:41.538 --> 00:00:46.344
+pida. Unir solo está apagado: una persona decide cuándo entra un cambio.
+
+9
+00:00:46.794 --> 00:00:52.455
+En Trabajo entre sprints está el sprint de preparación, el sprint cero, que viene
+
+10
+00:00:52.455 --> 00:00:53.154
+encendido.
+
+11
+00:00:53.604 --> 00:00:59.128
+En Límites de trabajo abierto, cuántos cambios en revisión puede tener cada persona y el
+
+12
+00:00:59.128 --> 00:01:00.132
+proyecto entero.
+
+13
+00:01:00.582 --> 00:01:06.713
+Y en Controles antes de unir: documentación al día, pruebas de pantalla y el probador a
+
+14
+00:01:06.713 --> 00:01:07.206
+ciegas.
+
+15
+00:01:07.656 --> 00:01:13.641
+Más abajo quedan los secretos del entorno, la exportación y la zona de peligro, que se ven
+
+16
+00:01:13.641 --> 00:01:14.904
+en otros capítulos.
+

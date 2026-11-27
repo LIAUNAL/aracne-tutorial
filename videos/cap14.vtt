@@ -1,0 +1,78 @@
+WEBVTT
+
+1
+00:00:03.000 --> 00:00:08.328
+Capítulo catorce. Desarrollar una tarea con el devkit.
+
+2
+00:00:08.778 --> 00:00:15.816
+Con el plan aprobado, Luis abrió el proyecto a desarrollo. Aracne subió al repositorio
+
+3
+00:00:15.816 --> 00:00:20.562
+AGENTS.md y la conexión al MCP para los agentes de código.
+
+4
+00:00:21.012 --> 00:00:28.467
+Diego, el desarrollador, tiene su clave del MCP en Mi cuenta. La clave se muestra una sola
+
+5
+00:00:28.467 --> 00:00:30.372
+vez y se puede revocar.
+
+6
+00:00:30.822 --> 00:00:37.485
+AGENTS.md le explica a cualquier agente de código cómo trabajar: dónde está lo pactado y,
+
+7
+00:00:37.485 --> 00:00:42.126
+si no habla MCP, cómo llamar las mismas herramientas con curl.
+
+8
+00:00:42.576 --> 00:00:48.271
+En la terminal, el agente de Diego le pide a Aracne la siguiente tarea. Aracne se la
+
+9
+00:00:48.271 --> 00:00:54.306
+presta a su nombre, con su ficha: qué hacer, cuándo está lista y su estimación en minutos
+
+10
+00:00:54.306 --> 00:00:54.984
+de agente.
+
+11
+00:00:55.434 --> 00:01:01.431
+Preparar espacio le da los comandos para trabajar la tarea en su propio worktree de git,
+
+12
+00:01:01.431 --> 00:01:02.658
+sin mezclar ramas.
+
+13
+00:01:03.108 --> 00:01:08.850
+Lee la arquitectura con leer documento, siempre la versión vigente de main. Y corre las
+
+14
+00:01:08.850 --> 00:01:13.932
+pruebas con aracne env, que le pone los secretos del proyecto sin mostrarlos.
+
+15
+00:01:14.382 --> 00:01:20.650
+Al terminar cada tarea, la marca en revisión. Si tuviera que soltarla, entregar tarea deja
+
+16
+00:01:20.650 --> 00:01:26.710
+una nota para quien la tome; y si el préstamo vence sin actividad, la tarea queda libre
+
+17
+00:01:26.710 --> 00:01:27.894
+para reasignarla.
+
+18
+00:01:28.344 --> 00:01:33.024
+Con las dos tareas de la historia en revisión, abre el pull request.
+
+19
+00:01:33.474 --> 00:01:39.738
+En el tablero, la historia aparece en revisión, con su pull request y las tareas de Diego.
+

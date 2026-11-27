@@ -1,0 +1,54 @@
+WEBVTT
+
+1
+00:00:03.000 --> 00:00:07.968
+Capítulo trece. Flujo, oficina y memoria.
+
+2
+00:00:08.418 --> 00:00:14.591
+La Oficina de agentes muestra quién trabaja en cada momento. El botón Cómo se conectan
+
+3
+00:00:14.591 --> 00:00:16.242
+abre el mapa del flujo.
+
+4
+00:00:16.692 --> 00:00:22.164
+El mapa dice qué agente sigue a cuál, y qué deja cada uno en el repositorio.
+
+5
+00:00:22.614 --> 00:00:28.278
+Reporte de etapas resume en qué va el proyecto, según los documentos que ya existen.
+
+6
+00:00:28.728 --> 00:00:34.812
+La Memoria guarda lo que el equipo acordó y todavía no está en un documento. Los agentes
+
+7
+00:00:34.812 --> 00:00:39.720
+la leen al empezar cada sesión, así no se repiten las mismas preguntas.
+
+8
+00:00:40.170 --> 00:00:46.853
+Cada nota dice de dónde salió. Una nota importante se fija, y una que ya no aplica se
+
+9
+00:00:46.853 --> 00:00:48.426
+marca, sin borrarla.
+
+10
+00:00:48.876 --> 00:00:55.961
+Y en Conocimiento, lo aprobado de todos los proyectos se une en un grafo: temas, actores,
+
+11
+00:00:55.961 --> 00:01:01.932
+sistemas, requisitos y decisiones. Aquí lo arma el modelo local, sin costo.
+
+12
+00:01:02.382 --> 00:01:07.983
+El agente de conocimiento responde preguntas sobre todos los proyectos, y cada respuesta
+
+13
+00:01:07.983 --> 00:01:09.702
+dice de qué documento sale.
+

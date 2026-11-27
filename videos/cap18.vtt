@@ -1,0 +1,78 @@
+WEBVTT
+
+1
+00:00:03.000 --> 00:00:07.920
+Capítulo dieciocho. Administración y operación.
+
+2
+00:00:08.370 --> 00:00:14.667
+En Administración, Personas y roles: quién entra al panel, su rol y sus proyectos. La
+
+3
+00:00:14.667 --> 00:00:20.298
+cuenta se crea con una contraseña temporal, que la persona cambia al entrar.
+
+4
+00:00:20.748 --> 00:00:24.708
+Clientes, para quién se construye cada proyecto.
+
+5
+00:00:25.158 --> 00:00:32.303
+Y Auditoría: cada acción queda registrada, con quién la hizo y cuándo. Las claves y los
+
+6
+00:00:32.303 --> 00:00:34.110
+tokens nunca aparecen.
+
+7
+00:00:34.560 --> 00:00:40.839
+En Ajustes de agentes están también las skills, que guían a cada agente, y las conexiones
+
+8
+00:00:40.839 --> 00:00:42.744
+MCP con servicios externos.
+
+9
+00:00:43.194 --> 00:00:49.784
+Un proyecto sale del panel como un archivo punto aracne punto zip, desde su Configuración.
+
+10
+00:00:49.784 --> 00:00:53.298
+Nunca lleva claves, ni el token del repositorio.
+
+11
+00:00:53.748 --> 00:01:00.846
+Y se importa en Proyectos. Lo nuevo: el panel pide el nombre, para no confundirlo con el
+
+12
+00:01:00.846 --> 00:01:01.572
+original.
+
+13
+00:01:02.022 --> 00:01:07.872
+Desde la terminal del servidor, la exportación y el respaldo diario de todos los
+
+14
+00:01:07.872 --> 00:01:12.990
+proyectos. Y para operar en lote, aracne-ops, aracne-ci y aracne-loop.
+
+15
+00:01:13.440 --> 00:01:19.004
+aracne-ops crea personas y claves en lote y decide tickets; aracne-ci corre las pruebas
+
+16
+00:01:19.004 --> 00:01:24.569
+cuando no hay GitHub Actions; aracne-loop mantiene al agente de código trabajando hasta
+
+17
+00:01:24.569 --> 00:01:25.656
+terminar el plan.
+
+18
+00:01:26.106 --> 00:01:33.036
+Por último, la zona de peligro de cada proyecto: reiniciar, unir sin controles o borrar.
+
+19
+00:01:33.036 --> 00:01:36.738
+Se muestra aquí, pero no se usa en el tutorial.
+

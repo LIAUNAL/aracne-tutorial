@@ -1,0 +1,78 @@
+WEBVTT
+
+1
+00:00:00.200 --> 00:00:07.161
+LiteLLM es una pasarela: una sola dirección que habla como OpenAI y, por detrás, llama al
+
+2
+00:00:07.161 --> 00:00:13.496
+modelo que usted defina. Puede ser Mistral, Gemini, OpenRouter o un modelo local.
+
+3
+00:00:14.046 --> 00:00:20.547
+Probemos. En un proyecto de laboratorio, le pedimos al analista un resumen del acta de la
+
+4
+00:00:20.547 --> 00:00:22.446
+reunión con la biblioteca.
+
+5
+00:00:22.896 --> 00:00:29.628
+El modelo corre en este computador, sin tarjeta gráfica, así que tarda un poco. Mientras
+
+6
+00:00:29.628 --> 00:00:32.688
+tanto, la respuesta va llegando al chat.
+
+7
+00:00:33.138 --> 00:00:39.191
+Ahí está: los cinco puntos salen del acta, y los escribió un modelo local a través de la
+
+8
+00:00:39.191 --> 00:00:39.810
+pasarela.
+
+9
+00:00:40.360 --> 00:00:47.340
+Ahora entra Luis, el líder técnico. En Mi cuenta vincula su token. Se guarda cifrado y
+
+10
+00:00:47.340 --> 00:00:50.992
+nunca se usa para los turnos de otra persona.
+
+11
+00:00:51.542 --> 00:00:57.017
+El turno corre con Claude Code, el motor de Claude, pero solo con las herramientas de
+
+12
+00:00:57.017 --> 00:01:00.302
+Aracne: no tiene archivos ni terminal del servidor.
+
+13
+00:01:00.852 --> 00:01:07.673
+Ahora, el límite de uso. Si la suscripción de Luis llega a su límite en medio del trabajo,
+
+14
+00:01:07.673 --> 00:01:13.812
+el turno no se pierde. Para mostrarlo, esta instancia de prueba simula el límite.
+
+15
+00:01:14.262 --> 00:01:21.028
+Aracne recibe el aviso de límite y sigue el mismo turno con el modelo de respaldo, Haiku
+
+16
+00:01:21.028 --> 00:01:22.950
+por API. El chat lo dice.
+
+17
+00:01:23.500 --> 00:01:30.810
+Por último, la comparación. La misma petición, con el acta, se hizo con tres proveedores.
+
+18
+00:01:30.810 --> 00:01:37.791
+En Consumo, filtrado por el laboratorio, se ve cada modelo con sus llamadas, tokens y
+
+19
+00:01:37.791 --> 00:01:38.284
+costo.
+

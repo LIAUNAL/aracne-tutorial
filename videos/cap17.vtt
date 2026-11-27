@@ -1,0 +1,54 @@
+WEBVTT
+
+1
+00:00:03.000 --> 00:00:07.608
+Capítulo diecisiete. Estado y consumo.
+
+2
+00:00:08.058 --> 00:00:14.889
+En Estado, Luis ve el proyecto de un vistazo. Primero, el sprint en curso, con sus
+
+3
+00:00:14.889 --> 00:00:16.722
+historias y su avance.
+
+4
+00:00:17.172 --> 00:00:23.632
+Después, el consumo del sprint y del proyecto: tokens, minutos de agente y dólares, de
+
+5
+00:00:23.632 --> 00:00:26.412
+todos los agentes, también el doctor.
+
+6
+00:00:26.862 --> 00:00:32.886
+Los bloqueos, quién tiene qué tarea, y los pull requests con el estado de su revisión.
+
+7
+00:00:33.336 --> 00:00:38.904
+Y lo que espera respuesta: supuestos, preguntas y pendientes de la memoria.
+
+8
+00:00:39.354 --> 00:00:46.659
+Como administradora, Adriana abre Consumo, en Ajustes de agentes. Ve las llamadas de cada
+
+9
+00:00:46.659 --> 00:00:49.122
+agente, sus tokens y su costo.
+
+10
+00:00:49.572 --> 00:00:54.764
+El filtro por proveedor separa lo que pasó por la API de Anthropic, por la pasarela
+
+11
+00:00:54.764 --> 00:00:57.204
+LiteLLM y por la suscripción de Claude.
+
+12
+00:00:57.654 --> 00:01:03.884
+Y la tabla por modelo dice cuánto costó cada uno. El costo sale de los precios registrados
+
+13
+00:01:03.884 --> 00:01:09.630
+en Modelos y precios: la suscripción y el modelo local, a cero dólares por llamada.
+

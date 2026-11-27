@@ -1,0 +1,70 @@
+WEBVTT
+
+1
+00:00:03.000 --> 00:00:08.136
+Capítulo dieciséis. Corregir y unir el pull request.
+
+2
+00:00:08.586 --> 00:00:14.158
+Diego corrigió lo que pidió el doctor: la clave secreta sale del entorno, las versiones
+
+3
+00:00:14.158 --> 00:00:19.794
+son las de la arquitectura, y la verificación muestra la aplicación corriendo con HTTPS.
+
+4
+00:00:20.244 --> 00:00:27.139
+Luis vuelve a Revisión. El pull request tiene un commit nuevo, que el doctor todavía no ha
+
+5
+00:00:27.139 --> 00:00:27.828
+revisado.
+
+6
+00:00:28.278 --> 00:00:33.765
+Seguir la revisión con el doctor abre el pull request, con sus cambios y la conversación
+
+7
+00:00:33.765 --> 00:00:34.638
+con el doctor.
+
+8
+00:00:35.088 --> 00:00:40.792
+Como hay un commit nuevo, el botón dice Pedir la revisión. Si el doctor ya hubiera
+
+9
+00:00:40.792 --> 00:00:47.053
+revisado el último commit, diría Pedir otra revisión, y avisaría que lo vuelve a leer todo
+
+10
+00:00:47.053 --> 00:00:48.096
+y gasta tokens.
+
+11
+00:00:48.546 --> 00:00:55.165
+Luis la pide. El doctor lee el pull request en su estado actual, no el de la revisión
+
+12
+00:00:55.165 --> 00:00:55.866
+anterior.
+
+13
+00:00:56.316 --> 00:01:01.404
+El doctor da su veredicto sobre el último commit, firmado con su nombre.
+
+14
+00:01:01.854 --> 00:01:08.766
+Con el doctor en listo, Luis usa Unir. El pull request entra a la cola de unión y se une a
+
+15
+00:01:08.766 --> 00:01:09.150
+main.
+
+16
+00:01:09.600 --> 00:01:16.367
+La historia queda unida y sus tareas pasan a hechas. Diego libera su espacio de trabajo
+
+17
+00:01:16.367 --> 00:01:18.000
+con limpiar espacios.
+

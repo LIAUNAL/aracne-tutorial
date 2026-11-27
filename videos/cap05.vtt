@@ -1,0 +1,78 @@
+WEBVTT
+
+1
+00:00:03.000 --> 00:00:08.328
+Capítulo cinco. Clientes, proyecto y personas.
+
+2
+00:00:08.778 --> 00:00:14.428
+Aquí empieza el proyecto de ejemplo. Todo proyecto pertenece a un cliente: en
+
+3
+00:00:14.428 --> 00:00:19.050
+Administración, Clientes, registramos la Biblioteca del barrio.
+
+4
+00:00:19.500 --> 00:00:26.079
+Ahora, en Proyectos, Nuevo proyecto: se llama Préstamo de libros, y su cliente es la
+
+5
+00:00:26.079 --> 00:00:26.940
+biblioteca.
+
+6
+00:00:27.390 --> 00:00:32.922
+Lo nuevo: el proyecto puede nacer sin repositorio. Los agentes de documentos trabajan
+
+7
+00:00:32.922 --> 00:00:38.454
+desde el primer día, y lo aprobado queda guardado en Aracne hasta que se conecte uno.
+
+8
+00:00:38.904 --> 00:00:46.126
+Abajo se arma el equipo. La administración principal queda siempre. Agregamos a Luis,
+
+9
+00:00:46.126 --> 00:00:53.772
+líder técnico; a Ana, analista; y a Diego, desarrollador. Cada uno entra con el rol que le
+
+10
+00:00:53.772 --> 00:00:54.792
+corresponde.
+
+11
+00:00:55.242 --> 00:00:57.498
+Creamos el proyecto.
+
+12
+00:00:57.948 --> 00:01:04.195
+El proyecto abre con su encabezado: el cliente, el repositorio por conectar, las personas
+
+13
+00:01:04.195 --> 00:01:10.512
+y el rol de quien mira. Un aviso recuerda qué espera al repositorio: desarrollo, el doctor
+
+14
+00:01:10.512 --> 00:01:11.916
+y los pull requests.
+
+15
+00:01:12.366 --> 00:01:17.467
+Si otra persona de la administración abre un proyecto en el que no está, ve el botón
+
+16
+00:01:17.467 --> 00:01:21.414
+Unirme al proyecto, para entrar con un rol sin tocar a los demás.
+
+17
+00:01:21.864 --> 00:01:26.112
+En Personas está el equipo, con su rol en este proyecto.
+
+18
+00:01:26.562 --> 00:01:32.093
+Y en Insumos subimos el acta de la reunión con la biblioteca, para que los agentes la
+
+19
+00:01:32.093 --> 00:01:32.418
+lean.
+

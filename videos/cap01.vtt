@@ -1,0 +1,70 @@
+WEBVTT
+
+1
+00:00:03.000 --> 00:00:07.728
+Capítulo uno. Qué es Aracne y primer ingreso.
+
+2
+00:00:08.178 --> 00:00:13.829
+Aracne es el panel donde un equipo opera sus agentes de inteligencia artificial: del acta
+
+3
+00:00:13.829 --> 00:00:19.290
+de una reunión al código unido en el repositorio, con una persona aprobando cada paso.
+
+4
+00:00:19.740 --> 00:00:26.089
+Cada persona entra con su correo y su contraseña. La primera vez, la administración le
+
+5
+00:00:26.089 --> 00:00:28.452
+entrega una contraseña temporal.
+
+6
+00:00:28.902 --> 00:00:35.493
+Al entrar, el panel le pide elegir una propia. La temporal deja de servir en cuanto la
+
+7
+00:00:35.493 --> 00:00:36.030
+cambia.
+
+8
+00:00:36.480 --> 00:00:44.047
+Ahora, Adriana, la administradora. Inicio muestra lo suyo: lo que espera su decisión, sus
+
+9
+00:00:44.047 --> 00:00:47.448
+tareas y tickets, y los agentes activos.
+
+10
+00:00:47.898 --> 00:00:53.851
+Más abajo, los proyectos con su etapa, las novedades del panel y las revisiones de los
+
+11
+00:00:53.851 --> 00:00:54.474
+doctores.
+
+12
+00:00:54.924 --> 00:01:01.229
+El menú lateral lleva a Proyectos, a Estándares de la organización, a Conocimiento, y a
+
+13
+00:01:01.229 --> 00:01:02.316
+Administración.
+
+14
+00:01:02.766 --> 00:01:08.521
+Y lo nuevo de esta versión: los agentes corren con el modelo que usted elija. Un modelo
+
+15
+00:01:08.521 --> 00:01:14.277
+local o cualquier proveedor detrás de LiteLLM, su suscripción de Claude, y un modelo de
+
+16
+00:01:14.277 --> 00:01:20.032
+respaldo cuando la suscripción llega a su límite. Es lo que muestran los capítulos dos,
+
+17
+00:01:20.032 --> 00:01:20.958
+tres y cuatro.
+
