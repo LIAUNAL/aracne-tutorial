@@ -1,78 +1,73 @@
 WEBVTT
 
-1
-00:00:00.200 --> 00:00:07.161
-LiteLLM es una pasarela: una sola dirección que habla como OpenAI y, por detrás, llama al
+00:00:00.000 --> 00:00:03.309
+Abra Préstamo de libros y entre en Configuración:
 
-2
-00:00:07.161 --> 00:00:13.496
-modelo que usted defina. Puede ser Mistral, Gemini, OpenRouter o un modelo local.
+00:00:03.309 --> 00:00:06.467
+ahora los ajustes se reparten en cuatro pestañas.
 
-3
-00:00:14.046 --> 00:00:20.547
-Probemos. En un proyecto de laboratorio, le pedimos al analista un resumen del acta de la
+00:00:06.467 --> 00:00:08.475
+En Trabajo entre sprints,
 
-4
-00:00:20.547 --> 00:00:22.446
-reunión con la biblioteca.
+00:00:08.475 --> 00:00:14.234
+deje activo el sprint de preparación para que los planes nuevos arranquen con una base para probar
 
-5
-00:00:22.896 --> 00:00:29.628
-El modelo corre en este computador, sin tarjeta gráfica, así que tarda un poco. Mientras
+00:00:14.234 --> 00:00:15.592
+los préstamos.
 
-6
-00:00:29.628 --> 00:00:32.688
-tanto, la respuesta va llegando al chat.
+00:00:15.760 --> 00:00:19.498
+En Entornos vemos las dos instancias de Préstamo de libros:
 
-7
-00:00:33.138 --> 00:00:39.191
-Ahí está: los cinco puntos salen del acta, y los escribió un modelo local a través de la
+00:00:19.498 --> 00:00:21.182
+Pruebas y Demostración.
 
-8
-00:00:39.191 --> 00:00:39.810
-pasarela.
+00:00:21.182 --> 00:00:25.559
+Compare su versión y su última operación antes de abrir el catálogo.
 
-9
-00:00:40.360 --> 00:00:47.340
-Ahora entra Luis, el líder técnico. En Mi cuenta vincula su token. Se guarda cifrado y
+00:00:25.720 --> 00:00:31.409
+En Diseño, abra Importar desde Figma y elija el archivo de Préstamo de libros.
 
-10
-00:00:47.340 --> 00:00:50.992
-nunca se usa para los turnos de otra persona.
+00:00:31.409 --> 00:00:37.237
+Como ya existe el diseño, elija agregar una revisión y pulse Importar archivo;
 
-11
-00:00:51.542 --> 00:00:57.017
-El turno corre con Claude Code, el motor de Claude, pero solo con las herramientas de
+00:00:37.237 --> 00:00:39.501
+no necesita conectar GitHub.
 
-12
-00:00:57.017 --> 00:01:00.302
-Aracne: no tiene archivos ni terminal del servidor.
+00:00:39.680 --> 00:00:43.465
+En Notas de memoria guardamos que, durante el piloto,
 
-13
-00:01:00.852 --> 00:01:07.673
-Ahora, el límite de uso. Si la suscripción de Luis llega a su límite en medio del trabajo,
+00:00:43.465 --> 00:00:47.064
+el personal avisa en mostrador si no se puede renovar.
 
-14
-00:01:07.673 --> 00:01:13.812
-el turno no se pierde. Para mostrarlo, esta instancia de prueba simula el límite.
+00:00:47.064 --> 00:00:50.373
+La fijamos para que los agentes no la cambien.
 
-15
-00:01:14.262 --> 00:01:21.028
-Aracne recibe el aviso de límite y sigue el mismo turno con el modelo de respaldo, Haiku
+00:00:50.560 --> 00:00:53.416
+Abra Configuración en Préstamo de libros:
 
-16
-00:01:21.028 --> 00:01:22.950
-por API. El chat lo dice.
+00:00:53.416 --> 00:00:56.330
+los ajustes se reparten en cuatro pestañas.
 
-17
-00:01:23.500 --> 00:01:30.810
-Por último, la comparación. La misma petición, con el acta, se hizo con tres proveedores.
+00:00:56.330 --> 00:00:58.768
+En Planificación y tareas,
 
-18
-00:01:30.810 --> 00:01:37.791
-En Consumo, filtrado por el laboratorio, se ve cada modelo con sus llamadas, tokens y
+00:00:58.768 --> 00:01:04.887
+active Nota de entrega obligatoria si quiere dejar un resumen al soltar la tarea de devolución.
 
-19
-00:01:37.791 --> 00:01:38.284
-costo.
+00:01:05.080 --> 00:01:08.087
+El equipo ya revisó y unió el plan en Git.
 
+00:01:08.087 --> 00:01:14.832
+Abra la vista previa y confirme en los archivos de ese commit que se retirarán Imprimir comprobante
+
+00:01:14.832 --> 00:01:15.842
+y su tarea.
+
+00:01:16.040 --> 00:01:22.437
+Para que el Analista de Préstamo de libros use Codex, abra Conectar en la tarjeta de ChatGPT.
+
+00:01:22.437 --> 00:01:25.131
+Elija la sesión de cada persona y guarde:
+
+00:01:25.131 --> 00:01:28.033
+los turnos de Ana usarán su propia cuenta.

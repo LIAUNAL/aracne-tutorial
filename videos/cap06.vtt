@@ -1,66 +1,91 @@
 WEBVTT
 
-1
-00:00:03.000 --> 00:00:07.704
-Capítulo seis. Configuración del proyecto.
+00:00:00.000 --> 00:00:03.309
+Abra Préstamo de libros y entre en Configuración:
 
-2
-00:00:08.154 --> 00:00:14.638
-Cada proyecto tiene sus propios ajustes, en Configuración. Están agrupados por tema y
+00:00:03.309 --> 00:00:06.467
+ahora los ajustes se reparten en cuatro pestañas.
 
-3
-00:00:14.638 --> 00:00:16.698
-escritos en lenguaje claro.
+00:00:06.467 --> 00:00:08.475
+En Trabajo entre sprints,
 
-4
-00:00:17.148 --> 00:00:23.783
-Primero, la revisión de cambios. Los revisores se llaman doctores: este proyecto tiene
+00:00:08.475 --> 00:00:14.234
+deje activo el sprint de preparación para que los planes nuevos arranquen con una base para probar
 
-5
-00:00:23.783 --> 00:00:28.644
-dos, y cada uno puede revisar todo, unas épicas o una etiqueta.
+00:00:14.234 --> 00:00:15.592
+los préstamos.
 
-6
-00:00:29.094 --> 00:00:35.214
-Cada ajuste trae, aparte, su detalle técnico, para el equipo que lo necesita.
+00:00:15.960 --> 00:00:18.479
+Baje a Límites de trabajo abierto:
 
-7
-00:00:35.664 --> 00:00:41.538
-Revisar solo hace que los doctores empiecen a revisar cada cambio nuevo sin que nadie lo
+00:00:18.479 --> 00:00:22.972
+al llegar a tres cambios en revisión, esa persona no toma más trabajo;
 
-8
-00:00:41.538 --> 00:00:46.344
-pida. Unir solo está apagado: una persona decide cuándo entra un cambio.
+00:00:22.972 --> 00:00:25.979
+con diez, se frena todo el proyecto.
 
-9
-00:00:46.794 --> 00:00:52.455
-En Trabajo entre sprints está el sprint de preparación, el sprint cero, que viene
+00:00:25.979 --> 00:00:30.496
+Cambie el tres a dos y abra Revisión de código sin guardar todavía.
 
-10
-00:00:52.455 --> 00:00:53.154
-encendido.
+00:00:30.880 --> 00:00:37.544
+En Revisores puede agregar un doctor y elegir si revisa todo, algunas épicas o una etiqueta.
 
-11
-00:00:53.604 --> 00:00:59.128
-En Límites de trabajo abierto, cuántos cambios en revisión puede tener cada persona y el
+00:00:37.544 --> 00:00:42.455
+Aquí Interfaz se encarga de los cambios con la etiqueta de interfaz;
 
-12
-00:00:59.128 --> 00:01:00.132
-proyecto entero.
+00:00:42.455 --> 00:00:46.449
+abra Detalle técnico para ver cómo se aplica ese alcance.
 
-13
-00:01:00.582 --> 00:01:06.713
-Y en Controles antes de unir: documentación al día, pruebas de pantalla y el probador a
+00:00:46.840 --> 00:00:53.109
+Con Revisar solo encendido, los doctores empiezan con cada cambio nuevo sin que nadie se lo pida.
 
-14
-00:01:06.713 --> 00:01:07.206
-ciegas.
+00:00:53.109 --> 00:00:57.649
+Como Unir solo está apagado, una persona decide cuándo entra el cambio.
 
-15
-00:01:07.656 --> 00:01:13.641
-Más abajo quedan los secretos del entorno, la exportación y la zona de peligro, que se ven
+00:00:58.040 --> 00:01:01.302
+Antes de unir el cambio de devoluciones,
 
-16
-00:01:13.641 --> 00:01:14.904
-en otros capítulos.
+00:01:01.302 --> 00:01:07.049
+el doctor pide la documentación que corresponda y capturas del último cambio en teléfono,
 
+00:01:07.049 --> 00:01:09.313
+tableta y escritorio.
+
+00:01:09.313 --> 00:01:15.501
+Después de unirlo, el probador usa la aplicación de pruebas como bibliotecaria y abre un ticket si
+
+00:01:15.501 --> 00:01:17.092
+la devolución falla.
+
+00:01:17.480 --> 00:01:23.680
+En Memoria y Engram se decide si los agentes pueden leer o escribir notas y cuántas notas recientes
+
+00:01:23.680 --> 00:01:25.572
+reciben en cada turno.
+
+00:01:25.572 --> 00:01:30.924
+Más abajo puede reconstruir el historial del proyecto o abrir las propuestas de Engram,
+
+00:01:30.924 --> 00:01:33.119
+que es la memoria compartida.
+
+00:01:33.480 --> 00:01:38.240
+Con permisos de administración verá el nombre de cada secreto, pero no su valor,
+
+00:01:38.240 --> 00:01:41.665
+y podrá exportar el proyecto sin claves.
+
+00:01:41.665 --> 00:01:44.045
+Más abajo está la Zona de peligro:
+
+00:01:44.045 --> 00:01:46.425
+en este ejercicio no la toque.
+
+00:01:46.800 --> 00:01:49.331
+Vuelva a Límites de trabajo abierto:
+
+00:01:49.331 --> 00:01:52.884
+el dos sigue ahí, aunque todavía no se aplica.
+
+00:01:52.884 --> 00:01:59.176
+Pulse Descartar cambios para recuperar el tres, o Guardar configuración si quiere aplicar el dos.

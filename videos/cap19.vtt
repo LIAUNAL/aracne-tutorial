@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.738
+En Entornos vemos las dos instancias de Préstamo de libros:
+
+00:00:03.738 --> 00:00:05.422
+Pruebas y Demostración.
+
+00:00:05.422 --> 00:00:09.799
+Compare su versión y su última operación antes de abrir el catálogo.
+
+00:00:10.160 --> 00:00:15.292
+Si quiere seguir el trabajo del equipo, elija Rama y escriba desarrollo;
+
+00:00:15.292 --> 00:00:20.435
+para una demo estable, elija Etiqueta y escriba ve uno punto dos punto cero.
+
+00:00:20.435 --> 00:00:25.114
+Crear despliegue guarda la ficha, pero el código se levanta con Desplegar.
+
+00:00:25.480 --> 00:00:28.742
+Guarde la contraseña ficticia solo en Pruebas:
+
+00:00:28.742 --> 00:00:33.572
+sustituye al secreto del proyecto con el mismo nombre en el próximo despliegue.
+
+00:00:33.572 --> 00:00:37.775
+El catálogo abre por su puerto o por el proxy si está configurado;
+
+00:00:37.775 --> 00:00:41.908
+la caché de construcción va en el manifiesto, no aquí.
+
+00:00:42.280 --> 00:00:47.725
+Detener baja los contenedores y deja los préstamos guardados para el próximo despliegue.
+
+00:00:47.725 --> 00:00:50.256
+Eliminar con datos sí los borra;
+
+00:00:50.256 --> 00:00:55.109
+Quitar despliegue borra la configuración, las variables y el historial.
+
+00:00:55.480 --> 00:01:00.333
+Ana puede consultar el registro, pero no pulsar Desplegar ni Detener.
+
+00:01:00.333 --> 00:01:02.910
+El PO y desarrollo sí pueden operar;
+
+00:01:02.910 --> 00:01:08.878
+configurar variables o eliminar con datos queda para administración y arquitectura.
+
+00:01:09.240 --> 00:01:13.675
+Aquí el registro del intento fallido ya está seleccionado arriba:
+
+00:01:13.675 --> 00:01:17.007
+la ruta de salud del catálogo no respondió.
+
+00:01:17.007 --> 00:01:22.824
+Para recuperar un código conocido, pulse Desplegar este commit en la fila correcta;
+
+00:01:22.824 --> 00:01:24.461
+los datos no retroceden.
+
+00:01:24.840 --> 00:01:30.308
+Active el interruptor y guarde si quiere que Pruebas se despliegue cuando el doctor une a la rama de
+
+00:01:30.308 --> 00:01:31.156
+trabajo.
+
+00:01:31.156 --> 00:01:36.868
+En Historial, busque al unir un PR para distinguirlo de un despliegue pedido con el botón.
+
+00:01:37.240 --> 00:01:43.625
+Pida al agente que consulte Pruebas con despliegues y lea el último fallo con registro despliegue.
+
+00:01:43.625 --> 00:01:48.142
+Puede revisar el servicio web sin mostrar los valores de los secretos;
+
+00:01:48.142 --> 00:01:50.499
+esas herramientas no despliegan.
