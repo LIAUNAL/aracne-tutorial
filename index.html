@@ -42,7 +42,7 @@ button{font:inherit;color:inherit}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 /* ---------- barra lateral ---------- */
-aside{background:var(--side);color:var(--side-ink);height:100vh;height:100dvh;position:sticky;top:0;display:flex;flex-direction:column;overflow:hidden}
+#side{background:var(--side);color:var(--side-ink);height:100vh;height:100dvh;position:sticky;top:0;display:flex;flex-direction:column;overflow:hidden}
 .brand{display:flex;align-items:center;gap:12px;padding:22px 22px 16px;text-decoration:none;color:inherit}
 .logo{width:34px;height:34px;flex:none}
 .brand b{display:block;font:700 19px/1.1 var(--display);letter-spacing:-.01em}
@@ -217,15 +217,15 @@ body.presenter .stage{max-height:76vh;max-width:calc(76vh * 16 / 9);margin:0 aut
   .topbar .brand{padding:0;gap:10px}.topbar .logo{width:28px;height:28px}.topbar .brand b{font-size:17px;white-space:nowrap}.topbar button{white-space:nowrap}.topbar .brand span span{display:none}
   .topbar button{display:inline-flex;align-items:center;gap:8px;min-height:40px;background:transparent;border:1px solid rgba(255,255,255,.28);color:var(--side-ink);border-radius:var(--r-ctl);padding:6px 12px;font-weight:600;cursor:pointer}
   .topbar .mini{width:44px;height:5px;border-radius:9px;background:rgba(255,255,255,.15);overflow:hidden}.topbar .mini i{display:block;height:100%;background:oklch(74% .12 172);width:0}
-  aside{position:fixed;inset:0 auto 0 0;z-index:50;width:min(340px,88vw);transform:translateX(-102%);transition:transform .22s cubic-bezier(.16,1,.3,1);box-shadow:0 0 40px rgba(0,0,0,.35);visibility:hidden}
-  aside.open{transform:none;visibility:visible}
+  #side{position:fixed;inset:0 auto 0 0;z-index:50;width:min(340px,88vw);transform:translateX(-102%);transition:transform .22s cubic-bezier(.16,1,.3,1);box-shadow:0 0 40px rgba(0,0,0,.35);visibility:hidden}
+  #side.open{transform:none;visibility:visible}
   .scrim.open{display:block;position:fixed;inset:0;z-index:40;background:rgba(10,12,25,.45)}
-  aside .close{display:inline-flex}
+  #side.open .close{display:inline-flex}
   .keys{display:none}
   main{padding-top:24px}
   .hero-new{grid-template-columns:1fr}
 }
-aside .close{display:none;margin-left:auto;background:transparent;border:1px solid rgba(255,255,255,.25);color:var(--side-ink);border-radius:var(--r-ctl);min-width:40px;min-height:40px;cursor:pointer;font-size:18px}
+#side .close{display:none;margin-left:auto;background:transparent;border:1px solid rgba(255,255,255,.25);color:var(--side-ink);border-radius:var(--r-ctl);min-width:40px;min-height:40px;cursor:pointer;font-size:18px}
 
 /* ---------- celular ---------- */
 @media (max-width:699px){
@@ -314,8 +314,8 @@ function markToc() {
   $('#home-link').setAttribute('aria-current', cur < 0 ? 'page' : 'false');
   $('#menu-label').textContent = cur < 0 ? 'Capítulos' : matchMedia('(max-width:699px)').matches ? `${DATA[cur].n} / ${DATA.length}` : `Capítulo ${DATA[cur].n} de ${DATA.length}`;
 }
-const openMenu = () => { $('#side').classList.add('open'); $('#scrim').classList.add('open'); $('#menu').setAttribute('aria-expanded', 'true'); ($('#toc a[aria-current="page"]') || $('#home-link')).focus({ preventScroll: false }); };
-const closeMenu = (focus) => { if (!$('#side').classList.contains('open')) return; $('#side').classList.remove('open'); $('#scrim').classList.remove('open'); $('#menu').setAttribute('aria-expanded', 'false'); if (focus) $('#menu').focus(); };
+const openMenu = () => { $('#main').inert = true; $('.topbar').inert = true; document.body.style.overflow = 'hidden'; $('#side').classList.add('open'); $('#scrim').classList.add('open'); $('#menu').setAttribute('aria-expanded', 'true'); ($('#toc a[aria-current="page"]') || $('#home-link')).focus({ preventScroll: false }); };
+const closeMenu = (focus) => { if (!$('#side').classList.contains('open')) return; $('#main').inert = false; $('.topbar').inert = false; document.body.style.overflow = ''; $('#side').classList.remove('open'); $('#scrim').classList.remove('open'); $('#menu').setAttribute('aria-expanded', 'false'); if (focus) $('#menu').focus(); };
 
 /* ---------- portada ---------- */
 function home() {
@@ -359,7 +359,6 @@ function chapter(i) {
     <ul class="chips" aria-label="Etiquetas y roles">${chips}</ul>
     <p class="summary">${esc(c.resumen)}</p>
     <p class="users">${c.n === 6 || c.grupo === 'actualizacion' ? 'Edición de diciembre · ejemplo didáctico' : 'Grabación de noviembre · usuarios de prueba: ' + esc(c.usuarios)}</p>
-    ${c.actualizacion?.length ? `<aside class="changed" aria-label="Continuación en la versión actual"><b>En la versión actual</b><ul>${c.actualizacion.map(id => DATA.find(item => item.n === id)).filter(Boolean).map(item => `<li><a href="#capitulo-${item.n}">${esc(item.titulo)}</a></li>`).join('')}</ul></aside>` : ''}
     ${c.cambios && c.cambios.length ? `<section class="changed" aria-labelledby="qc"><h2 id="qc">Qué cambió</h2><ul>${c.cambios.map((x) => `<li>${esc(x.replace(/\s*\[[^\]]*\]$/, ''))} ${prs((x.match(/\[([^\]]*)\]$/) || ['', ''])[1].match(/\d+(–#\d+)?/g) || [])}</li>`).join('')}</ul></section>` : ''}
     <div class="tabs" role="tablist" aria-label="Contenido del capítulo">
       ${[['video', 'Video'], ['manual', 'Manual'], ['funciona', 'Cómo funciona'], ['practica', 'Práctica']].map(([k, l]) => `<button type="button" role="tab" id="t-${k}" aria-controls="p-${k}" data-tab="${k}">${l}</button>`).join('')}
@@ -367,12 +366,13 @@ function chapter(i) {
     <section class="pane" id="p-video" role="tabpanel" aria-labelledby="t-video">
       <div class="stage">${c.video ? `<video id="video" controls preload="metadata" playsinline src="${c.video}"></video>` : `<div class="soon"><span class="num">${String(c.n).padStart(2, '0')}</span><strong>${esc(c.titulo)}</strong><span>Video en preparación. Abajo está lo que va a mostrar.</span></div>`}</div>
       <div class="vbar"><span>${c.video ? 'Narración en español con subtítulos.' : 'El guion del video ya está listo; la grabación se hace en una instancia de prueba.'}</span>
-        <span style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="btn" id="fs" ${c.video ? '' : 'disabled'}>Pantalla completa</button><button type="button" class="btn" id="pres">Modo presentador</button></span></div>
+        <span style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="btn" id="fs" ${c.video ? '' : 'disabled'}>Pantalla completa</button><button type="button" class="btn" id="pres">${document.body.classList.contains('presenter') ? 'Salir del modo presentador' : 'Modo presentador'}</button></span></div>
       <section class="scenes" aria-labelledby="sc"><h2 id="sc">En este video</h2><ol>${c.escenas.map((s) => `<li><span>${esc(s)}</span></li>`).join('')}</ol></section>
     </section>
     <section class="pane" id="p-manual" role="tabpanel" aria-labelledby="t-manual"><div class="doc">${c.manual_html}${c.imagenes ? `<div class="shots">${c.imagenes.map((f, k) => `<figure><a href="images/${f}" target="_blank" rel="noopener"><img src="images/${f}" alt="Paso ${k + 2} del token de GitHub" loading="lazy"></a><figcaption>Paso ${k + 2}</figcaption></figure>`).join('')}</div>` : ''}<p class="src">Fuente: ${esc(c.fuentes.join(' · '))}</p></div></section>
     <section class="pane" id="p-funciona" role="tabpanel" aria-labelledby="t-funciona">${c.destacado ? featured(c) : ''}<div class="doc">${c.funciona_html}</div></section>
     <section class="pane" id="p-practica" role="tabpanel" aria-labelledby="t-practica">${practiceHtml(c)}</section>
+    ${c.actualizacion?.length ? `<aside class="changed" aria-label="Continuación en la versión actual"><b>En la versión actual</b><ul>${c.actualizacion.map(id => DATA.find(item => item.n === id)).filter(Boolean).map(item => `<li><a href="#capitulo-${item.n}">${esc(item.titulo)}</a></li>`).join('')}</ul></aside>` : ''}
     <nav class="pager" aria-label="Capítulo anterior y siguiente">
       ${p ? `<a id="prev" href="#capitulo-${p.n}"><small>← Anterior</small><b>${p.n}. ${esc(p.titulo)}</b></a>` : '<a id="prev" href="#inicio"><small>← Volver</small><b>Inicio del tutorial</b></a>'}
       ${n ? `<a id="next" href="#capitulo-${n.n}"><small>Siguiente →</small><b>${n.n}. ${esc(n.titulo)}</b></a>` : '<a id="next" href="#inicio"><small>Fin del tutorial →</small><b>Volver al inicio</b></a>'}
@@ -399,7 +399,7 @@ function setTab(t, user) {
   document.querySelectorAll('.tabs button').forEach((b) => { const on = b.dataset.tab === t; b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1; });
   document.querySelectorAll('.pane').forEach((p) => p.classList.toggle('on', p.id === 'p-' + t));
   if (t !== 'video') stopVideo();
-  if (user) { const b = $(`.tabs button[data-tab="${t}"]`); b && b.scrollIntoView({ block: 'nearest', inline: 'nearest' }); }
+  if (user) { history.replaceState({tab:t}, ''); const b = $(`.tabs button[data-tab="${t}"]`); b && b.scrollIntoView({ block: 'nearest', inline: 'nearest' }); }
 }
 const stopVideo = () => document.querySelectorAll('video').forEach((v) => v.pause());
 
@@ -463,16 +463,19 @@ function wirePractice(c) {
 }
 
 /* ---------- navegación ---------- */
-function route() {
+function route(event) {
+  document.body.classList.remove('presenter');
+  tab = history.state?.tab || 'video';
   const m = location.hash.match(/capitulo-(\d+)/);
   const i = m ? DATA.findIndex((c) => c.n === +m[1]) : -1;
   closeMenu(false);
   if (i < 0) home(); else chapter(i);
+  if (event) $('#main').focus({preventScroll:true});
   window.scrollTo(0, 0);
 }
 const go = (i) => { location.hash = i < 0 ? 'inicio' : 'capitulo-' + DATA[(i + DATA.length) % DATA.length].n; };
 const fullscreen = () => { const v = $('#video'); if (!v) return; setTab('video'); if (document.fullscreenElement) document.exitFullscreen(); else if (v.requestFullscreen) v.requestFullscreen().catch(() => {}); else if (v.webkitEnterFullscreen) v.webkitEnterFullscreen(); };
-const presenter = () => { if (cur < 0) return; document.body.classList.toggle('presenter'); setTab('video'); };
+const presenter = () => { if (cur < 0) return; const active = document.body.classList.toggle('presenter'); $('#pres').textContent = active ? 'Salir del modo presentador' : 'Modo presentador'; setTab('video'); };
 const theme = () => { const r = document.documentElement; const dark = r.dataset.theme === 'dark'; r.dataset.theme = dark ? 'light' : 'dark'; try { localStorage.setItem('aracne-tutorial-tema', r.dataset.theme); } catch (e) {} };
 try { const t = localStorage.getItem('aracne-tutorial-tema') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); document.documentElement.dataset.theme = t; } catch (e) {}
 $('#theme').onclick = theme;
@@ -484,7 +487,7 @@ matchMedia('(max-width:1099px)').addEventListener('change', () => closeMenu(fals
 window.addEventListener('hashchange', route);
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') { if ($('#side').classList.contains('open')) { closeMenu(true); return; } if (document.body.classList.contains('presenter') && !document.fullscreenElement) presenter(); return; }
-  if (e.ctrlKey || e.metaKey || e.altKey || /INPUT|TEXTAREA|SELECT|VIDEO/.test(e.target.tagName)) return;
+  if ($('#side').classList.contains('open') || e.ctrlKey || e.metaKey || e.altKey || /INPUT|TEXTAREA|SELECT|VIDEO/.test(e.target.tagName)) return;
   const k = e.key;
   if (/^[0-9]$/.test(k)) { go((k === '0' ? 10 : +k) - 1); e.preventDefault(); }
   else if (k === 'ArrowRight' || k === 'ArrowDown' && e.shiftKey) { go(cur + 1); e.preventDefault(); }
