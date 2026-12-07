@@ -1,114 +1,88 @@
 WEBVTT
 
-1
 00:00:03.000 --> 00:00:08.064
 Capítulo tres. Agentes con la suscripción de Claude.
 
-2
 00:00:08.514 --> 00:00:14.561
 Con una suscripción Claude Pro o Max, los agentes de Aracne corren sin una clave de API
 
-3
 00:00:14.561 --> 00:00:20.538
 pagada por uso. Primero se genera un token, en una terminal con Claude Code instalado.
 
-4
 00:00:20.988 --> 00:00:27.021
 El comando claude setup-token abre el navegador para autorizar con la cuenta y entrega un
 
-5
 00:00:27.021 --> 00:00:32.172
 token que empieza por sk-ant-oat. Hay que guardarlo: no se vuelve a mostrar.
 
-6
 00:00:32.622 --> 00:00:38.574
 En Modelos y precios, la credencial Claude suscripción se conecta eligiendo cómo se usan
 
-7
 00:00:38.574 --> 00:00:39.318
 los tokens.
 
-8
 00:00:39.768 --> 00:00:45.803
 Lo recomendado es el token de cada persona: cada quien vincula el suyo, y solo se usa para
 
-9
 00:00:45.803 --> 00:00:51.570
 los turnos que esa persona inicia. Un token para todo el servidor es para un panel que
 
-10
 00:00:51.570 --> 00:00:53.112
 opera una sola persona.
 
-11
-00:00:53.562 --> 00:01:00.945
-Cada credencial deja correr dos turnos al mismo tiempo; si llegan más, esperan en cola.
+00:00:53.650 --> 00:00:58.014
+En Turnos a la vez, deje dos, el valor por defecto.
 
-12
-00:01:00.945 --> 00:01:01.794
-Guardamos.
+00:00:58.014 --> 00:01:02.491
+Si se ocupan los cupos del proveedor, los demás turnos esperan.
 
-13
-00:01:02.244 --> 00:01:07.784
+00:01:02.491 --> 00:01:03.957
+Guarde.
+
+00:01:04.354 --> 00:01:09.894
 Luego se registra el modelo de la suscripción. El identificador es el del modelo de
 
-14
-00:01:07.784 --> 00:01:13.657
+00:01:09.894 --> 00:01:15.767
 Claude, y el precio es cero, porque la suscripción no cobra por llamada: se paga una vez
 
-15
-00:01:13.657 --> 00:01:14.124
+00:01:15.767 --> 00:01:16.234
 al mes.
 
-16
-00:01:14.574 --> 00:01:21.222
+00:01:16.684 --> 00:01:23.332
 Ahora se asigna al analista. En el mismo formulario se elige el modelo de respaldo, Haiku
 
-17
-00:01:21.222 --> 00:01:27.496
+00:01:23.332 --> 00:01:29.606
 por API, que sigue el turno si la suscripción llega a su límite de uso. Guardamos la
 
-18
-00:01:27.496 --> 00:01:28.542
+00:01:29.606 --> 00:01:30.652
 configuración.
 
-19
-00:01:28.992 --> 00:01:35.972
+00:01:31.102 --> 00:01:38.082
 Ahora entra Luis, el líder técnico. En Mi cuenta vincula su token. Se guarda cifrado y
 
-20
-00:01:35.972 --> 00:01:39.624
+00:01:38.082 --> 00:01:41.734
 nunca se usa para los turnos de otra persona.
 
-21
-00:01:40.074 --> 00:01:45.018
+00:01:42.184 --> 00:01:47.128
 Luis le hace al analista la misma petición, con el acta adjunta.
 
-22
-00:01:45.468 --> 00:01:50.943
+00:01:47.578 --> 00:01:53.053
 El turno corre con Claude Code, el motor de Claude, pero solo con las herramientas de
 
-23
-00:01:50.943 --> 00:01:54.228
+00:01:53.053 --> 00:01:56.338
 Aracne: no tiene archivos ni terminal del servidor.
 
-24
-00:01:54.678 --> 00:01:59.526
+00:01:56.788 --> 00:02:01.636
 La respuesta usa el mismo acta, con el modelo de la suscripción.
 
-25
-00:01:59.976 --> 00:02:06.368
+00:02:02.086 --> 00:02:08.478
 En Consumo, como administradora, aparece el turno con sus tokens, y el costo vuelve a ser
 
-26
-00:02:06.368 --> 00:02:09.744
+00:02:08.478 --> 00:02:11.854
 cero dólares: ya está pagado en la suscripción.
 
-27
-00:02:10.194 --> 00:02:16.955
+00:02:12.304 --> 00:02:19.065
 Una nota final: las suscripciones Pro y Max son de uso personal. Por eso lo recomendado es
 
-28
-00:02:16.955 --> 00:02:19.434
+00:02:19.065 --> 00:02:21.544
 que cada persona vincule la suya.
-

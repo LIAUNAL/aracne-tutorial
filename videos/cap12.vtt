@@ -1,74 +1,64 @@
 WEBVTT
 
-1
 00:00:03.000 --> 00:00:09.168
 Capítulo doce. Plan, sprint cero y tareas en tiempo de agente.
 
-2
 00:00:09.618 --> 00:00:16.196
 Con la arquitectura aprobada sigue el planificador. Luis le pide el plan de la primera
 
-3
 00:00:16.196 --> 00:00:16.578
 fase.
 
-4
 00:00:17.028 --> 00:00:24.354
 El planificador trabaja por etapas. Primero, las historias de usuario, agrupadas en
 
-5
 00:00:24.354 --> 00:00:24.972
 épicas.
 
-6
-00:00:25.422 --> 00:00:31.322
-Todo plan nuevo empieza con un sprint cero: usuarios de prueba, datos semilla, un modo de
+00:00:25.300 --> 00:00:29.268
+En Configuración, abra Planificación y tareas.
 
-7
-00:00:31.322 --> 00:00:34.902
-prueba, el documento del entorno y una prueba de humo.
+00:00:29.268 --> 00:00:34.445
+Con Empezar con un sprint de preparación activado, revise en la propuesta las cinco
 
-8
-00:00:35.352 --> 00:00:41.536
+00:00:34.445 --> 00:00:36.067
+historias del sprint cero.
+
+00:00:36.562 --> 00:00:42.746
 Luis aprueba las historias, y el planificador sigue con las tareas de cada una y su
 
-9
-00:00:41.536 --> 00:00:45.336
+00:00:42.746 --> 00:00:46.546
 estimación. Así, cada etapa se revisa por separado.
 
-10
-00:00:45.786 --> 00:00:51.576
+00:00:46.996 --> 00:00:52.786
 Cada tarea se estima en minutos de agente, no en días de persona: lo que tarda un agente
 
-11
-00:00:51.576 --> 00:00:55.458
+00:00:52.786 --> 00:00:56.668
 de código en hacerla, con sus tokens y su costo en dólares.
 
-12
-00:00:55.908 --> 00:01:01.985
+00:00:57.118 --> 00:01:03.195
 Luis aprueba las tareas, y por último el planificador reparte las historias en sprints.
 
-13
-00:01:01.985 --> 00:01:08.272
-Cada etapa queda en el mismo plan, y Aracne lo valida antes de aceptarlo: por ejemplo, que
+00:01:03.295 --> 00:01:07.047
+En Revisar y decidir, pulse Aprobar y subir.
 
-14
-00:01:08.272 --> 00:01:09.948
-no falte el sprint cero.
+00:01:07.047 --> 00:01:12.302
+Si cambió la base, el plan queda intacto: pida una propuesta nueva.
 
-15
-00:01:10.398 --> 00:01:16.458
+00:01:12.873 --> 00:01:18.933
 En Sprints e historias queda el tablero: el sprint cero, los sprints siguientes y el total
 
-16
-00:01:16.458 --> 00:01:17.670
+00:01:18.933 --> 00:01:20.145
 estimado del plan.
 
-17
-00:01:18.120 --> 00:01:23.675
-En la vista de sprints se ve el flujo entre sprints. Con Adelantar tareas, quien termina
+00:01:20.275 --> 00:01:22.853
+Sprints muestra el calendario.
 
-18
-00:01:23.675 --> 00:01:29.040
-antes puede tomar trabajo del sprint siguiente sin esperar a que se cierre el actual.
+00:01:22.853 --> 00:01:26.807
+Abra Configuración, Planificación y tareas.
 
+00:01:26.807 --> 00:01:32.323
+En Trabajo entre sprints, consulte cuándo se pueden adelantar tareas y cuántos sprints
+
+00:01:32.323 --> 00:01:33.606
+permite el proyecto.

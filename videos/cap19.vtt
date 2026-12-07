@@ -1,79 +1,82 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:03.738
-En Entornos vemos las dos instancias de Préstamo de libros:
+00:00:00.100 --> 00:00:05.816
+En Entornos vemos las dos instancias de Préstamo de libros: Pruebas y Demostración.
 
-00:00:03.738 --> 00:00:05.422
-Pruebas y Demostración.
-
-00:00:05.422 --> 00:00:09.799
+00:00:05.816 --> 00:00:10.255
 Compare su versión y su última operación antes de abrir el catálogo.
 
-00:00:10.160 --> 00:00:15.292
-Si quiere seguir el trabajo del equipo, elija Rama y escriba desarrollo;
+00:00:10.700 --> 00:00:16.319
+Si quiere seguir el trabajo del equipo, elija Rama y escriba desarrollo; para una demo
 
-00:00:15.292 --> 00:00:20.435
-para una demo estable, elija Etiqueta y escriba ve uno punto dos punto cero.
+00:00:16.319 --> 00:00:20.370
+estable, elija Etiqueta y escriba ve uno punto dos punto cero.
 
-00:00:20.435 --> 00:00:25.114
+00:00:20.370 --> 00:00:25.357
 Crear despliegue guarda la ficha, pero el código se levanta con Desplegar.
 
-00:00:25.480 --> 00:00:28.742
-Guarde la contraseña ficticia solo en Pruebas:
+00:00:25.820 --> 00:00:31.361
+Guarde la contraseña ficticia solo en Pruebas: sustituye al secreto del proyecto con el
 
-00:00:28.742 --> 00:00:33.572
-sustituye al secreto del proyecto con el mismo nombre en el próximo despliegue.
+00:00:31.361 --> 00:00:33.781
+mismo nombre en el próximo despliegue.
 
-00:00:33.572 --> 00:00:37.775
-El catálogo abre por su puerto o por el proxy si está configurado;
+00:00:33.781 --> 00:00:38.896
+El catálogo abre por su puerto o por el proxy si está configurado; la caché de
 
-00:00:37.775 --> 00:00:41.908
-la caché de construcción va en el manifiesto, no aquí.
+00:00:38.896 --> 00:00:41.651
+construcción va en el manifiesto, no aquí.
 
-00:00:42.280 --> 00:00:47.725
+00:00:42.100 --> 00:00:47.535
 Detener baja los contenedores y deja los préstamos guardados para el próximo despliegue.
 
-00:00:47.725 --> 00:00:50.256
-Eliminar con datos sí los borra;
+00:00:47.535 --> 00:00:53.354
+Eliminar con datos sí los borra; Quitar despliegue borra la configuración, las variables
 
-00:00:50.256 --> 00:00:55.109
-Quitar despliegue borra la configuración, las variables y el historial.
+00:00:53.354 --> 00:00:54.346
+y el historial.
 
-00:00:55.480 --> 00:01:00.333
+00:00:54.820 --> 00:00:59.694
 Ana puede consultar el registro, pero no pulsar Desplegar ni Detener.
 
-00:01:00.333 --> 00:01:02.910
-El PO y desarrollo sí pueden operar;
+00:00:59.694 --> 00:01:05.024
+El PO y desarrollo sí pueden operar; configurar variables o eliminar con datos queda
 
-00:01:02.910 --> 00:01:08.878
-configurar variables o eliminar con datos queda para administración y arquitectura.
+00:01:05.024 --> 00:01:07.245
+para administración y arquitectura.
 
-00:01:09.240 --> 00:01:13.675
-Aquí el registro del intento fallido ya está seleccionado arriba:
+00:01:07.700 --> 00:01:13.358
+Aquí el registro del intento fallido ya está seleccionado arriba: la ruta de salud del
 
-00:01:13.675 --> 00:01:17.007
-la ruta de salud del catálogo no respondió.
+00:01:13.358 --> 00:01:14.806
+catálogo no respondió.
 
-00:01:17.007 --> 00:01:22.824
-Para recuperar un código conocido, pulse Desplegar este commit en la fila correcta;
+00:01:14.806 --> 00:01:20.749
+Para recuperar un código conocido, pulse Desplegar este commit en la fila correcta; los
 
-00:01:22.824 --> 00:01:24.461
-los datos no retroceden.
+00:01:20.749 --> 00:01:22.115
+datos no retroceden.
 
-00:01:24.840 --> 00:01:30.308
-Active el interruptor y guarde si quiere que Pruebas se despliegue cuando el doctor une a la rama de
+00:01:22.580 --> 00:01:27.297
+Active el interruptor y guarde si quiere que Pruebas se despliegue cuando el doctor une
 
-00:01:30.308 --> 00:01:31.156
-trabajo.
+00:01:27.297 --> 00:01:28.436
+a la rama de trabajo.
 
-00:01:31.156 --> 00:01:36.868
-En Historial, busque al unir un PR para distinguirlo de un despliegue pedido con el botón.
+00:01:28.436 --> 00:01:33.932
+En Historial, busque al unir un PR para distinguirlo de un despliegue pedido con el
 
-00:01:37.240 --> 00:01:43.625
-Pida al agente que consulte Pruebas con despliegues y lea el último fallo con registro despliegue.
+00:01:33.932 --> 00:01:34.329
+botón.
 
-00:01:43.625 --> 00:01:48.142
-Puede revisar el servicio web sin mostrar los valores de los secretos;
+00:01:34.780 --> 00:01:40.141
+Pida al agente que consulte Pruebas con despliegues y lea el último fallo con registro
 
-00:01:48.142 --> 00:01:50.499
-esas herramientas no despliegan.
+00:01:40.141 --> 00:01:40.827
+despliegue.
+
+00:01:40.827 --> 00:01:46.572
+Puede revisar el servicio web sin mostrar los valores de los secretos; esas herramientas
+
+00:01:46.572 --> 00:01:47.486
+no despliegan.

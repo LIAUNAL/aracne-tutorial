@@ -1,110 +1,82 @@
 WEBVTT
 
-1
 00:00:03.000 --> 00:00:09.312
 Capítulo cuatro. Un modelo por agente: mezcla, respaldo y costo.
 
-2
 00:00:09.762 --> 00:00:15.949
 Cada agente corre con el modelo que se le asigne. Para empezar, Asignar modelo a todos le
 
-3
 00:00:15.949 --> 00:00:19.842
 pone el mismo modelo a los catorce agentes del servidor.
 
-4
 00:00:20.292 --> 00:00:25.740
 Elegimos Sonnet por la suscripción y, como respaldo, Haiku por API.
 
-5
 00:00:26.190 --> 00:00:31.830
 Un clic, y los catorce quedan activos con el mismo modelo y el mismo respaldo.
 
-6
 00:00:32.280 --> 00:00:39.016
 Después se ajusta agente por agente. El doctor, que revisa los pull requests en segundo
 
-7
 00:00:39.016 --> 00:00:41.184
 plano, va con Haiku por API.
 
-8
 00:00:41.634 --> 00:00:47.268
 Y el agente de conocimiento, que extrae el grafo de los documentos aprobados, con el
 
-9
 00:00:47.268 --> 00:00:49.146
 modelo local de la pasarela.
 
-10
 00:00:49.596 --> 00:00:54.732
 Así queda la mezcla: cada fila dice con qué modelo corre su agente.
 
-11
 00:00:55.182 --> 00:01:02.003
 Ahora, el límite de uso. Si la suscripción de Luis llega a su límite en medio del trabajo,
 
-12
 00:01:02.003 --> 00:01:08.142
 el turno no se pierde. Para mostrarlo, esta instancia de prueba simula el límite.
 
-13
 00:01:08.592 --> 00:01:15.358
 Aracne recibe el aviso de límite y sigue el mismo turno con el modelo de respaldo, Haiku
 
-14
 00:01:15.358 --> 00:01:17.280
 por API. El chat lo dice.
 
-15
 00:01:17.730 --> 00:01:23.530
 Si Ana, la analista, todavía no ha vinculado su token, el analista no corre por la
 
-16
 00:01:23.530 --> 00:01:27.066
 suscripción: le muestra los pasos para vincularlo.
 
-17
 00:01:27.516 --> 00:01:33.287
 Ana vincula el suyo en Mi cuenta, y desde ese momento sus turnos también corren con su
 
-18
 00:01:33.287 --> 00:01:34.092
 suscripción.
 
-19
 00:01:34.542 --> 00:01:41.852
 Por último, la comparación. La misma petición, con el acta, se hizo con tres proveedores.
 
-20
 00:01:41.852 --> 00:01:48.833
 En Consumo, filtrado por el laboratorio, se ve cada modelo con sus llamadas, tokens y
 
-21
 00:01:48.833 --> 00:01:49.326
 costo.
 
-22
 00:01:49.776 --> 00:01:56.339
 El modelo local no cuesta nada, pero en este equipo tarda más. La suscripción responde en
 
-23
 00:01:56.339 --> 00:02:02.976
 segundos y tampoco cobra por llamada. Haiku por API cobra fracciones de centavo por turno.
 
-24
-00:02:03.426 --> 00:02:08.953
-Las herramientas son las mismas en los tres caminos: Aracne les da a todos el mismo
+00:02:03.500 --> 00:02:09.061
+Al elegir el modelo en la configuración del agente, revise el aviso: con Qwen por
 
-25
-00:02:08.953 --> 00:02:12.282
-registro de herramientas, con los mismos permisos.
+00:02:09.061 --> 00:02:12.837
+LiteLLM, el agente no puede buscar ni leer páginas web.
 
-26
-00:02:12.732 --> 00:02:18.655
+00:02:13.192 --> 00:02:19.115
 Y en la tabla de agentes, un interruptor apaga un agente, y otro le quita el acceso a los
 
-27
-00:02:18.655 --> 00:02:20.052
+00:02:19.115 --> 00:02:20.512
 insumos del proyecto.
-

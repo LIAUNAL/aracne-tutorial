@@ -1,91 +1,85 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:03.309
-Abra Préstamo de libros y entre en Configuración:
+00:00:00.100 --> 00:00:05.608
+Abra Préstamo de libros y entre en Configuración: ahora los ajustes se reparten en
 
-00:00:03.309 --> 00:00:06.467
-ahora los ajustes se reparten en cuatro pestañas.
+00:00:05.608 --> 00:00:06.683
+cuatro pestañas.
 
-00:00:06.467 --> 00:00:08.475
-En Trabajo entre sprints,
+00:00:06.683 --> 00:00:11.458
+En Trabajo entre sprints, deje activo el sprint de preparación para que los planes
 
-00:00:08.475 --> 00:00:14.234
-deje activo el sprint de preparación para que los planes nuevos arranquen con una base para probar
+00:00:11.458 --> 00:00:14.719
+nuevos arranquen con una base para probar los préstamos.
 
-00:00:14.234 --> 00:00:15.592
-los préstamos.
+00:00:15.180 --> 00:00:21.036
+Baje a Límites de trabajo abierto: al llegar a tres cambios en revisión, esa persona no
 
-00:00:15.960 --> 00:00:18.479
-Baje a Límites de trabajo abierto:
+00:00:21.036 --> 00:00:24.671
+toma más trabajo; con diez, se frena todo el proyecto.
 
-00:00:18.479 --> 00:00:22.972
-al llegar a tres cambios en revisión, esa persona no toma más trabajo;
-
-00:00:22.972 --> 00:00:25.979
-con diez, se frena todo el proyecto.
-
-00:00:25.979 --> 00:00:30.496
+00:00:24.671 --> 00:00:29.340
 Cambie el tres a dos y abra Revisión de código sin guardar todavía.
 
-00:00:30.880 --> 00:00:37.544
-En Revisores puede agregar un doctor y elegir si revisa todo, algunas épicas o una etiqueta.
+00:00:29.820 --> 00:00:35.223
+En Revisores puede agregar un doctor y elegir si revisa todo, algunas épicas o una
 
-00:00:37.544 --> 00:00:42.455
-Aquí Interfaz se encarga de los cambios con la etiqueta de interfaz;
+00:00:35.223 --> 00:00:35.816
+etiqueta.
 
-00:00:42.455 --> 00:00:46.449
-abra Detalle técnico para ver cómo se aplica ese alcance.
+00:00:35.816 --> 00:00:40.867
+Aquí Interfaz se encarga de los cambios con la etiqueta de interfaz; abra Detalle
 
-00:00:46.840 --> 00:00:53.109
-Con Revisar solo encendido, los doctores empiezan con cada cambio nuevo sin que nadie se lo pida.
+00:00:40.867 --> 00:00:43.610
+técnico para ver cómo se aplica ese alcance.
 
-00:00:53.109 --> 00:00:57.649
+00:00:44.060 --> 00:00:49.732
+Con Revisar solo encendido, los doctores empiezan con cada cambio nuevo sin que nadie se
+
+00:00:49.732 --> 00:00:50.248
+lo pida.
+
+00:00:50.248 --> 00:00:55.197
 Como Unir solo está apagado, una persona decide cuándo entra el cambio.
 
-00:00:58.040 --> 00:01:01.302
-Antes de unir el cambio de devoluciones,
+00:00:55.660 --> 00:01:00.857
+Antes de unir el cambio de devoluciones, el doctor pide la documentación que corresponda
 
-00:01:01.302 --> 00:01:07.049
-el doctor pide la documentación que corresponda y capturas del último cambio en teléfono,
+00:01:00.857 --> 00:01:04.577
+y capturas del último cambio en teléfono, tableta y escritorio.
 
-00:01:07.049 --> 00:01:09.313
-tableta y escritorio.
+00:01:04.577 --> 00:01:09.923
+Después de unirlo, el probador usa la aplicación de pruebas como bibliotecaria y abre un
 
-00:01:09.313 --> 00:01:15.501
-Después de unirlo, el probador usa la aplicación de pruebas como bibliotecaria y abre un ticket si
+00:01:09.923 --> 00:01:11.746
+ticket si la devolución falla.
 
-00:01:15.501 --> 00:01:17.092
-la devolución falla.
+00:01:12.220 --> 00:01:17.217
+En Memoria y Engram se decide si los agentes pueden leer o escribir notas y cuántas
 
-00:01:17.480 --> 00:01:23.680
-En Memoria y Engram se decide si los agentes pueden leer o escribir notas y cuántas notas recientes
+00:01:17.217 --> 00:01:19.505
+notas recientes reciben en cada turno.
 
-00:01:23.680 --> 00:01:25.572
-reciben en cada turno.
-
-00:01:25.572 --> 00:01:30.924
+00:01:19.505 --> 00:01:24.852
 Más abajo puede reconstruir el historial del proyecto o abrir las propuestas de Engram,
 
-00:01:30.924 --> 00:01:33.119
+00:01:24.852 --> 00:01:26.635
 que es la memoria compartida.
 
-00:01:33.480 --> 00:01:38.240
-Con permisos de administración verá el nombre de cada secreto, pero no su valor,
+00:01:27.100 --> 00:01:32.835
+Con permisos de administración verá el nombre de cada secreto, pero no su valor, y podrá
 
-00:01:38.240 --> 00:01:41.665
-y podrá exportar el proyecto sin claves.
+00:01:32.835 --> 00:01:34.920
+exportar el proyecto sin claves.
 
-00:01:41.665 --> 00:01:44.045
-Más abajo está la Zona de peligro:
+00:01:34.920 --> 00:01:39.767
+Más abajo está la Zona de peligro: en este ejercicio no la toque.
 
-00:01:44.045 --> 00:01:46.425
-en este ejercicio no la toque.
+00:01:40.220 --> 00:01:46.114
+Vuelva a Límites de trabajo abierto: el dos sigue ahí, aunque todavía no se aplica.
 
-00:01:46.800 --> 00:01:49.331
-Vuelva a Límites de trabajo abierto:
+00:01:46.114 --> 00:01:51.420
+Pulse Descartar cambios para recuperar el tres, o Guardar configuración si quiere
 
-00:01:49.331 --> 00:01:52.884
-el dos sigue ahí, aunque todavía no se aplica.
-
-00:01:52.884 --> 00:01:59.176
-Pulse Descartar cambios para recuperar el tres, o Guardar configuración si quiere aplicar el dos.
+00:01:51.420 --> 00:01:52.403
+aplicar el dos.

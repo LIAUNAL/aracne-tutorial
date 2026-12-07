@@ -1,54 +1,49 @@
 WEBVTT
 
-1
 00:00:03.000 --> 00:00:07.968
 Capítulo trece. Flujo, oficina y memoria.
 
-2
 00:00:08.418 --> 00:00:14.591
 La Oficina de agentes muestra quién trabaja en cada momento. El botón Cómo se conectan
 
-3
 00:00:14.591 --> 00:00:16.242
 abre el mapa del flujo.
 
-4
 00:00:16.692 --> 00:00:22.164
 El mapa dice qué agente sigue a cuál, y qué deja cada uno en el repositorio.
 
-5
 00:00:22.614 --> 00:00:28.278
 Reporte de etapas resume en qué va el proyecto, según los documentos que ya existen.
 
-6
-00:00:28.728 --> 00:00:34.812
-La Memoria guarda lo que el equipo acordó y todavía no está en un documento. Los agentes
+00:00:28.700 --> 00:00:33.102
+En Memoria quedan los acuerdos que aún no están en un documento aprobado.
 
-7
-00:00:34.812 --> 00:00:39.720
-la leen al empezar cada sesión, así no se repiten las mismas preguntas.
+00:00:33.102 --> 00:00:35.806
+Cada nota indica quién la anotó.
 
-8
-00:00:40.170 --> 00:00:46.853
-Cada nota dice de dónde salió. Una nota importante se fija, y una que ya no aplica se
+00:00:35.806 --> 00:00:41.167
+Usa Fijar para que los agentes no la reemplacen, o Ya no aplica para marcarla sin
 
-9
-00:00:46.853 --> 00:00:48.426
-marca, sin borrarla.
+00:00:41.167 --> 00:00:41.763
+borrarla.
 
-10
-00:00:48.876 --> 00:00:55.961
-Y en Conocimiento, lo aprobado de todos los proyectos se une en un grafo: temas, actores,
+00:00:41.763 --> 00:00:48.096
+En Configuración, Memoria y Engram, se define si los agentes pueden leer o registrar
 
-11
-00:00:55.961 --> 00:01:01.932
-sistemas, requisitos y decisiones. Aquí lo arma el modelo local, sin costo.
+00:00:48.096 --> 00:00:48.548
+notas.
 
-12
-00:01:02.382 --> 00:01:07.983
-El agente de conocimiento responde preguntas sobre todos los proyectos, y cada respuesta
+00:00:49.020 --> 00:00:53.448
+En Conocimiento, abre Grafo y busca cola de reservas.
 
-13
-00:01:07.983 --> 00:01:09.702
-dice de qué documento sale.
+00:00:53.448 --> 00:00:57.478
+Selecciona el tema y abre el acta para comprobar la fuente.
 
+00:00:57.478 --> 00:01:02.593
+En Cómo se preparó esta información ves el costo del análisis, si lo hubo.
+
+00:01:02.593 --> 00:01:08.011
+También puedes preguntarle al agente: solo consulta los proyectos a los que tienes
+
+00:01:08.011 --> 00:01:08.473
+acceso.

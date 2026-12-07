@@ -1,62 +1,52 @@
 WEBVTT
 
-1
 00:00:03.000 --> 00:00:08.040
 Capítulo nueve. Brief y PRD sin repositorio.
 
-2
 00:00:08.490 --> 00:00:15.735
 Luis, el líder técnico, sigue con el brief. Con el levantamiento aprobado, el brief ya
 
-3
 00:00:15.735 --> 00:00:16.914
 puede empezar.
 
-4
 00:00:17.364 --> 00:00:21.996
 Le pide el brief a partir del levantamiento y de las respuestas de Marta.
 
-5
 00:00:22.446 --> 00:00:27.030
 Mientras el agente escribe, el video avanza más rápido.
 
-6
 00:00:27.480 --> 00:00:33.669
 Llega la propuesta. Si Luis escribe otro mensaje sin decidirla, Aracne le recuerda que la
 
-7
 00:00:33.669 --> 00:00:37.632
 decida primero, porque el agente trabaja con lo aprobado.
 
-8
 00:00:38.082 --> 00:00:44.471
 Puede enviar de todos modos, y la propuesta queda fija sobre el cuadro de mensaje. O
 
-9
 00:00:44.471 --> 00:00:47.514
 revisarla ahora: la revisa y la aprueba.
 
-10
 00:00:47.964 --> 00:00:55.764
 Ahora el PRD, el documento de requisitos. Luis vuelve a los agentes y elige PRD.
 
-11
 00:00:56.214 --> 00:01:02.496
 El PRD es el documento más largo de esta etapa: requisitos numerados, cómo se comprueba
 
-12
 00:01:02.496 --> 00:01:04.734
 cada uno y qué queda por fuera.
 
-13
-00:01:05.184 --> 00:01:07.920
-Luis lo revisa y lo aprueba.
+00:01:05.100 --> 00:01:07.857
+Luis abre Revisar y decidir.
 
-14
-00:01:08.370 --> 00:01:13.801
-El encabezado del proyecto lleva la cuenta: los documentos aprobados quedan guardados en
+00:01:07.857 --> 00:01:11.875
+Lee el pe erre de y pulsa Aprobar y guardar en Aracne.
 
-15
-00:01:13.801 --> 00:01:17.010
-Aracne, y se suben al repositorio cuando se conecte.
+00:01:11.875 --> 00:01:15.165
+El encabezado ya cuenta tres documentos.
 
+00:01:15.165 --> 00:01:20.858
+Adriana abre Conectar repositorio: con un token que permita escribir y la casilla Subir
+
+00:01:20.858 --> 00:01:23.737
+ahora marcada, se subirán en un solo commit.

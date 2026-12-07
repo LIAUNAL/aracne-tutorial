@@ -1,110 +1,88 @@
 WEBVTT
 
-1
 00:00:03.000 --> 00:00:07.800
 Capítulo dos. Cualquier modelo con LiteLLM.
 
-2
 00:00:08.250 --> 00:00:15.211
 LiteLLM es una pasarela: una sola dirección que habla como OpenAI y, por detrás, llama al
 
-3
 00:00:15.211 --> 00:00:21.546
 modelo que usted defina. Puede ser Mistral, Gemini, OpenRouter o un modelo local.
 
-4
 00:00:21.996 --> 00:00:28.633
 En su archivo de configuración, cada modelo tiene un nombre. Aquí hay dos: qwen local, que
 
-5
 00:00:28.633 --> 00:00:33.132
 corre en este mismo equipo con Ollama, y Haiku, de Anthropic.
 
-6
 00:00:33.582 --> 00:00:39.380
 Con docker compose se arranca el servicio, y la lista de modelos confirma que la pasarela
 
-7
 00:00:39.380 --> 00:00:39.966
 responde.
 
-8
-00:00:40.416 --> 00:00:47.131
-Ahora, en Aracne. En Administración, Modelos y precios, la credencial Compatible con
+00:00:40.500 --> 00:00:44.328
+En Ajustes de agentes, abra Modelos y precios.
 
-9
-00:00:47.131 --> 00:00:52.008
-OpenAI pide dos datos: la URL base de la pasarela y su clave.
+00:00:44.328 --> 00:00:48.155
+En Compatible con OpenAI, pulse Conectar.
 
-10
-00:00:52.458 --> 00:01:00.088
-La URL termina en barra v1. La clave es la clave maestra de LiteLLM: se guarda cifrada y
+00:00:48.155 --> 00:00:54.503
+Con el panel en Docker Compose, use el nombre del servicio LiteLLM, puerto cuatro mil y
 
-11
-00:01:00.088 --> 00:01:02.082
-no se vuelve a mostrar.
+00:00:54.503 --> 00:00:56.254
+barra ve uno, como aquí.
 
-12
-00:01:02.532 --> 00:01:08.765
+00:00:56.254 --> 00:01:00.846
+Use localhost si el panel corre directamente en ese mismo equipo.
+
+00:01:00.846 --> 00:01:04.303
+Pegue la clave de la pasarela y pulse Guardar.
+
+00:01:04.712 --> 00:01:10.945
 Con la credencial conectada, se registra el modelo. El botón Traer modelos del servicio le
 
-13
-00:01:08.765 --> 00:01:11.604
+00:01:10.945 --> 00:01:13.784
 pregunta a la pasarela qué modelos tiene.
 
-14
-00:01:12.054 --> 00:01:18.006
+00:01:14.234 --> 00:01:20.186
 Elegimos qwen local y le ponemos precio cero, porque un modelo local no cobra por llamada.
 
-15
-00:01:18.456 --> 00:01:24.790
+00:01:20.636 --> 00:01:26.970
 Ahora se lo asignamos al analista. Al elegirlo, Aracne advierte lo que no se tiene por
 
-16
-00:01:24.790 --> 00:01:29.136
+00:01:26.970 --> 00:01:31.316
 esta vía: razonamiento visible, caché y búsqueda en la web.
 
-17
-00:01:29.586 --> 00:01:33.498
+00:01:31.766 --> 00:01:35.678
 Guardamos y lo activamos con el interruptor de la tabla.
 
-18
-00:01:33.948 --> 00:01:40.449
+00:01:36.128 --> 00:01:42.629
 Probemos. En un proyecto de laboratorio, le pedimos al analista un resumen del acta de la
 
-19
-00:01:40.449 --> 00:01:42.348
+00:01:42.629 --> 00:01:44.528
 reunión con la biblioteca.
 
-20
-00:01:42.798 --> 00:01:49.530
+00:01:44.978 --> 00:01:51.710
 El modelo corre en este computador, sin tarjeta gráfica, así que tarda un poco. Mientras
 
-21
-00:01:49.530 --> 00:01:52.590
+00:01:51.710 --> 00:01:54.770
 tanto, la respuesta va llegando al chat.
 
-22
-00:01:53.040 --> 00:01:59.093
+00:01:55.220 --> 00:02:01.273
 Ahí está: los cinco puntos salen del acta, y los escribió un modelo local a través de la
 
-23
-00:01:59.093 --> 00:01:59.712
+00:02:01.273 --> 00:02:01.892
 pasarela.
 
-24
-00:02:00.162 --> 00:02:06.882
+00:02:02.342 --> 00:02:09.062
 En Consumo queda el turno: el agente, el modelo, los tokens y el costo, que es cero
 
-25
-00:02:06.882 --> 00:02:07.530
+00:02:09.062 --> 00:02:09.710
 dólares.
 
-26
-00:02:07.980 --> 00:02:14.503
+00:02:10.160 --> 00:02:16.683
 Si mañana quiere usar Mistral o Gemini, se agregan al archivo de LiteLLM y se registran
 
-27
-00:02:14.503 --> 00:02:20.052
+00:02:16.683 --> 00:02:22.232
 aquí. Mistral directo también sirve: es otra URL base del mismo proveedor.
-

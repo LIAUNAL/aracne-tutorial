@@ -1,78 +1,82 @@
 WEBVTT
 
-1
 00:00:03.000 --> 00:00:07.920
 Capítulo dieciocho. Administración y operación.
 
-2
 00:00:08.370 --> 00:00:14.667
 En Administración, Personas y roles: quién entra al panel, su rol y sus proyectos. La
 
-3
 00:00:14.667 --> 00:00:20.298
 cuenta se crea con una contraseña temporal, que la persona cambia al entrar.
 
-4
 00:00:20.748 --> 00:00:24.708
 Clientes, para quién se construye cada proyecto.
 
-5
 00:00:25.158 --> 00:00:32.303
 Y Auditoría: cada acción queda registrada, con quién la hizo y cuándo. Las claves y los
 
-6
 00:00:32.303 --> 00:00:34.110
 tokens nunca aparecen.
 
-7
 00:00:34.560 --> 00:00:40.839
 En Ajustes de agentes están también las skills, que guían a cada agente, y las conexiones
 
-8
 00:00:40.839 --> 00:00:42.744
 MCP con servicios externos.
 
-9
-00:00:43.194 --> 00:00:49.784
-Un proyecto sale del panel como un archivo punto aracne punto zip, desde su Configuración.
+00:00:43.060 --> 00:00:47.819
+En Configuración, abra Administración y baje a Exportar proyecto.
 
-10
-00:00:49.784 --> 00:00:53.298
-Nunca lleva claves, ni el token del repositorio.
+00:00:47.819 --> 00:00:52.781
+Si el proyecto contiene Figma privado, marque Incluir Figma privado.
 
-11
-00:00:53.748 --> 00:01:00.846
-Y se importa en Proyectos. Lo nuevo: el panel pide el nombre, para no confundirlo con el
+00:00:52.781 --> 00:00:58.123
+Exportar descarga un archivo punto Aracne punto zip, sin claves ni token del
 
-12
-00:01:00.846 --> 00:01:01.572
-original.
+00:00:58.123 --> 00:00:58.967
+repositorio.
 
-13
-00:01:02.022 --> 00:01:07.872
-Desde la terminal del servidor, la exportación y el respaldo diario de todos los
+00:00:59.420 --> 00:01:05.544
+En Proyectos, pulse Importar proyecto, elija el archivo y cambie el nombre de la copia.
 
-14
-00:01:07.872 --> 00:01:12.990
-proyectos. Y para operar en lote, aracne-ops, aracne-ci y aracne-loop.
+00:01:05.544 --> 00:01:10.981
+Si incluye Figma privado, marque la casilla de confianza solo tras verificar su
 
-15
-00:01:13.440 --> 00:01:19.004
+00:01:10.981 --> 00:01:11.807
+procedencia.
+
+00:01:11.807 --> 00:01:13.733
+Pulse Importar.
+
+00:01:13.733 --> 00:01:19.009
+Desde la terminal del servidor también puede exportar y respaldar todos los proyectos a
+
+00:01:19.009 --> 00:01:19.434
+diario.
+
+00:01:20.040 --> 00:01:25.604
 aracne-ops crea personas y claves en lote y decide tickets; aracne-ci corre las pruebas
 
-16
-00:01:19.004 --> 00:01:24.569
+00:01:25.604 --> 00:01:31.169
 cuando no hay GitHub Actions; aracne-loop mantiene al agente de código trabajando hasta
 
-17
-00:01:24.569 --> 00:01:25.656
+00:01:31.169 --> 00:01:32.167
 terminar el plan.
 
-18
-00:01:26.106 --> 00:01:33.036
-Por último, la zona de peligro de cada proyecto: reiniciar, unir sin controles o borrar.
+00:01:32.267 --> 00:01:36.695
+Reiniciar proyecto y Eliminar proyecto están en el encabezado.
 
-19
-00:01:33.036 --> 00:01:36.738
-Se muestra aquí, pero no se usa en el tutorial.
+00:01:36.695 --> 00:01:41.388
+En Configuración, abra Administración y baje a Zona de peligro.
 
+00:01:41.388 --> 00:01:45.776
+Allí están las excepciones, como Unir sin controles.
+
+00:01:45.776 --> 00:01:48.391
+Las dejamos desactivadas.
+
+00:01:48.867 --> 00:01:52.261
+El recorrido sigue en el capítulo diecinueve.
+
+00:01:52.261 --> 00:01:57.644
+Abra Entornos para comparar las instancias de pruebas y demostración antes de desplegar.

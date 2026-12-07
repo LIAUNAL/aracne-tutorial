@@ -1,70 +1,52 @@
 WEBVTT
 
-1
 00:00:03.000 --> 00:00:08.016
 Capítulo quince. Doctores y revisión automática.
 
-2
 00:00:08.466 --> 00:00:15.411
 En Sprints e historias, la vista Revisión es la mesa de los doctores. Este proyecto tiene
 
-3
 00:00:15.411 --> 00:00:21.186
 dos, que revisan solos cada dos minutos. Una persona decide cuándo se une.
 
-4
 00:00:21.636 --> 00:00:27.280
 El pull request de Diego ya tiene su revisión. El doctor lo bloquea, con razones
 
-5
 00:00:27.280 --> 00:00:32.571
 concretas: una clave secreta fija en el código, y una versión de Django con
 
-6
 00:00:32.571 --> 00:00:34.476
 vulnerabilidades conocidas.
 
-7
 00:00:34.926 --> 00:00:40.456
 La revisión queda también como comentario en el pull request de GitHub, firmada con el
 
-8
 00:00:40.456 --> 00:00:41.742
 nombre de su doctor.
 
-9
 00:00:42.192 --> 00:00:46.656
 Revisar ahora lanza una ronda sin esperar el siguiente turno.
 
-10
-00:00:47.106 --> 00:00:52.155
-Antes de dar por lista una historia, el doctor revisa los controles del proyecto: la
+00:00:46.980 --> 00:00:52.900
+En Configuración del proyecto, abre Revisión de código y baja a Controles antes de unir.
 
-11
-00:00:52.155 --> 00:00:57.564
-documentación al día cuando un cambio toca partes delicadas, como la base o el despliegue,
+00:00:52.900 --> 00:00:58.018
+Si están activados, el doctor exige documentación al día para cambios delicados y
 
-12
-00:00:57.564 --> 00:01:01.050
-y la evidencia de pantallas en las historias con interfaz.
+00:00:58.018 --> 00:01:00.987
+pruebas de pantalla para historias de interfaz.
 
-13
-00:01:01.500 --> 00:01:07.028
+00:01:01.540 --> 00:01:07.068
 Para las historias con interfaz también está el probador a ciegas: un agente que abre la
 
-14
-00:01:07.028 --> 00:01:12.494
+00:01:07.068 --> 00:01:12.534
 aplicación con un navegador Playwright y prueba los criterios sin ver el código. Lo que
 
-15
-00:01:12.494 --> 00:01:15.132
+00:01:12.534 --> 00:01:15.172
 falla queda como ticket, con sus capturas.
 
-16
-00:01:15.582 --> 00:01:21.307
+00:01:15.622 --> 00:01:21.347
 Aquí el doctor corre con Haiku por API, como se configuró en el capítulo cuatro: cada
 
-17
-00:01:21.307 --> 00:01:24.270
+00:01:21.347 --> 00:01:24.310
 revisión cuesta centavos y queda en Consumo.
-

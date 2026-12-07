@@ -1,73 +1,70 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.397
-Para que el Analista de Préstamo de libros use Codex, abra Conectar en la tarjeta de ChatGPT.
+00:00:00.100 --> 00:00:05.855
+Para que el Analista de Préstamo de libros use Codex, abra Conectar en la tarjeta de
 
-00:00:06.397 --> 00:00:09.091
-Elija la sesión de cada persona y guarde:
+00:00:05.855 --> 00:00:06.403
+ChatGPT.
 
-00:00:09.091 --> 00:00:11.993
-los turnos de Ana usarán su propia cuenta.
+00:00:06.403 --> 00:00:12.321
+Elija la sesión de cada persona y guarde: los turnos de Ana usarán su propia cuenta.
 
-00:00:12.360 --> 00:00:15.146
-Si el panel lo opera una sola persona,
+00:00:12.780 --> 00:00:18.415
+Si el panel lo opera una sola persona, la administración puede vincular una sesión para
 
-00:00:15.146 --> 00:00:19.129
-la administración puede vincular una sesión para todo el servidor.
+00:00:18.415 --> 00:00:19.516
+todo el servidor.
 
-00:00:19.129 --> 00:00:25.711
-Use el inicio con ChatGPT o, si aparece, la sesión de Codex que ya existe en el servidor;
+00:00:19.516 --> 00:00:24.969
+Use el inicio con ChatGPT o, si aparece, la sesión de Codex que ya existe en el
 
-00:00:25.711 --> 00:00:29.612
-para el equipo de la biblioteca dejamos el modo personal.
+00:00:24.969 --> 00:00:29.593
+servidor; para el equipo de la biblioteca dejamos el modo personal.
 
-00:00:30.000 --> 00:00:34.493
+00:00:30.060 --> 00:00:34.704
 Ahora Ana entra en Mi cuenta y pulsa Iniciar sesión con ChatGPT.
 
-00:00:34.493 --> 00:00:39.613
+00:00:34.704 --> 00:00:40.317
 Esto vincula solo su cuenta, no la de las demás personas que trabajan en el proyecto.
 
-00:00:40.000 --> 00:00:41.579
-Deje abierto el panel,
+00:00:40.780 --> 00:00:46.095
+Deje abierto el panel, abra el enlace en la otra pestaña y escriba el código que le
 
-00:00:41.579 --> 00:00:46.885
-abra el enlace en la otra pestaña y escriba el código que le acaba de aparecer.
+00:00:46.095 --> 00:00:47.248
+acaba de aparecer.
 
-00:00:46.885 --> 00:00:49.392
-Tiene quince minutos para aprobarlo;
+00:00:47.248 --> 00:00:53.090
+Tiene quince minutos para aprobarlo; el de esta captura no sirve para iniciar sesión.
 
-00:00:49.392 --> 00:00:52.771
-el de esta captura no sirve para iniciar sesión.
-
-00:00:53.160 --> 00:00:58.071
+00:00:53.540 --> 00:00:58.822
 Al volver al panel, Ana ve que su cuenta quedó vinculada sin tener que recargar.
 
-00:00:58.071 --> 00:01:02.367
+00:00:58.822 --> 00:01:03.350
 Aracne empieza a registrar los modelos disponibles para esa cuenta.
 
-00:01:02.760 --> 00:01:07.474
+00:01:03.780 --> 00:01:08.807
 En Modelos y precios, la administración puede traer los modelos que falten.
 
-00:01:07.474 --> 00:01:12.315
-Si no hay sesión del servidor ni de quien administra, como en esta consulta,
+00:01:08.807 --> 00:01:14.718
+Si no hay sesión del servidor ni de quien administra, como en esta consulta, Aracne trae
 
-00:01:12.315 --> 00:01:15.032
-Aracne trae el catálogo de Codex.
+00:01:14.718 --> 00:01:16.128
+el catálogo de Codex.
 
-00:01:15.400 --> 00:01:20.822
+00:01:16.580 --> 00:01:21.773
 Aquí vemos dos modelos de ejemplo con entrada y salida a cero dólares en Aracne.
 
-00:01:20.822 --> 00:01:24.258
-Eso no cambia el costo ni los límites del plan,
+00:01:21.773 --> 00:01:27.378
+Eso no cambia el costo ni los límites del plan, y un modelo registrado aún no está
 
-00:01:24.258 --> 00:01:27.962
-y un modelo registrado aún no está asignado al Analista.
+00:01:27.378 --> 00:01:28.814
+asignado al Analista.
 
-00:01:28.360 --> 00:01:33.236
+00:01:29.300 --> 00:01:34.008
 Guarde Codex como modelo del Analista y Haiku por API como respaldo.
 
-00:01:33.236 --> 00:01:39.018
-Luego, en la Oficina de agentes de Préstamo de libros, pida un ejemplo de devolución atrasada:
+00:01:34.008 --> 00:01:39.591
+Luego, en la Oficina de agentes de Préstamo de libros, pida un ejemplo de devolución
 
-00:01:39.018 --> 00:01:44.428
-si se alcanza el límite de ChatGPT, el chat avisará que sigue con Haiku.
+00:01:39.591 --> 00:01:45.041
+atrasada: si se alcanza el límite de ChatGPT, el chat avisará que sigue con Haiku.

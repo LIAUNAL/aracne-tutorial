@@ -1,73 +1,64 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:03.309
-Abra Préstamo de libros y entre en Configuración:
+00:00:00.100 --> 00:00:05.956
+Baje a Límites de trabajo abierto: al llegar a tres cambios en revisión, esa persona no
 
-00:00:03.309 --> 00:00:06.467
-ahora los ajustes se reparten en cuatro pestañas.
+00:00:05.956 --> 00:00:09.591
+toma más trabajo; con diez, se frena todo el proyecto.
 
-00:00:06.467 --> 00:00:08.475
-En Trabajo entre sprints,
+00:00:09.591 --> 00:00:14.260
+Cambie el tres a dos y abra Revisión de código sin guardar todavía.
 
-00:00:08.475 --> 00:00:14.234
-deje activo el sprint de preparación para que los planes nuevos arranquen con una base para probar
+00:00:14.740 --> 00:00:20.359
+Si quiere seguir el trabajo del equipo, elija Rama y escriba desarrollo; para una demo
 
-00:00:14.234 --> 00:00:15.592
-los préstamos.
+00:00:20.359 --> 00:00:24.410
+estable, elija Etiqueta y escriba ve uno punto dos punto cero.
 
-00:00:15.760 --> 00:00:19.498
-En Entornos vemos las dos instancias de Préstamo de libros:
+00:00:24.410 --> 00:00:29.397
+Crear despliegue guarda la ficha, pero el código se levanta con Desplegar.
 
-00:00:19.498 --> 00:00:21.182
-Pruebas y Demostración.
+00:00:29.860 --> 00:00:35.665
+En Crear tarea, pida la tarjeta con el libro, la fecha y el botón de renovación.
 
-00:00:21.182 --> 00:00:25.559
-Compare su versión y su última operación antes de abrir el catálogo.
+00:00:35.665 --> 00:00:41.308
+Marque solo Disposición visual: la revisión no permite incluir el comportamiento del
 
-00:00:25.720 --> 00:00:31.409
-En Diseño, abra Importar desde Figma y elija el archivo de Préstamo de libros.
+00:00:41.308 --> 00:00:41.711
+botón.
 
-00:00:31.409 --> 00:00:37.237
-Como ya existe el diseño, elija agregar una revisión y pulse Importar archivo;
+00:00:42.180 --> 00:00:47.373
+Abra la decisión sobre renovaciones y siga la fuente hasta el pasaje del acta: una
 
-00:00:37.237 --> 00:00:39.501
-no necesita conectar GitHub.
+00:00:47.373 --> 00:00:49.273
+reserva bloquea la renovación.
 
-00:00:39.680 --> 00:00:43.465
-En Notas de memoria guardamos que, durante el piloto,
+00:00:49.273 --> 00:00:53.432
+Que lleguen más consultas al mostrador es solo una hipótesis.
 
-00:00:43.465 --> 00:00:47.064
-el personal avisa en mostrador si no se puede renovar.
+00:00:53.900 --> 00:00:58.965
+Con Lectura y publicación habilitado, confirme el destino de la biblioteca que aparece
 
-00:00:47.064 --> 00:00:50.373
-La fijamos para que los agentes no la cambien.
+00:00:58.965 --> 00:01:02.205
+en el historial y pulse Publicar manualmente en Engram.
 
-00:00:50.560 --> 00:00:53.416
-Abra Configuración en Préstamo de libros:
+00:01:02.205 --> 00:01:06.835
+Compruebe que la regla de quince días figura como Publicada en Engram.
 
-00:00:53.416 --> 00:00:56.330
-los ajustes se reparten en cuatro pestañas.
+00:01:07.300 --> 00:01:12.353
+La rama se movió mientras revisábamos, así que el tablero queda intacto.
 
-00:00:56.330 --> 00:00:58.768
-En Planificación y tareas,
+00:01:12.353 --> 00:01:17.887
+Pulse Volver a consultar, revise el nuevo commit y confírmelo solo si coincide con lo
 
-00:00:58.768 --> 00:01:04.887
-active Nota de entrega obligatoria si quiere dejar un resumen al soltar la tarea de devolución.
+00:01:17.887 --> 00:01:18.603
+que espera.
 
-00:01:05.080 --> 00:01:08.087
-El equipo ya revisó y unió el plan en Git.
+00:01:19.060 --> 00:01:24.375
+Deje abierto el panel, abra el enlace en la otra pestaña y escriba el código que le
 
-00:01:08.087 --> 00:01:14.832
-Abra la vista previa y confirme en los archivos de ese commit que se retirarán Imprimir comprobante
+00:01:24.375 --> 00:01:25.528
+acaba de aparecer.
 
-00:01:14.832 --> 00:01:15.842
-y su tarea.
-
-00:01:16.040 --> 00:01:22.437
-Para que el Analista de Préstamo de libros use Codex, abra Conectar en la tarjeta de ChatGPT.
-
-00:01:22.437 --> 00:01:25.131
-Elija la sesión de cada persona y guarde:
-
-00:01:25.131 --> 00:01:28.033
-los turnos de Ana usarán su propia cuenta.
+00:01:25.528 --> 00:01:31.370
+Tiene quince minutos para aprobarlo; el de esta captura no sirve para iniciar sesión.

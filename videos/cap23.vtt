@@ -1,70 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:03.007
+00:00:00.100 --> 00:00:03.405
 El equipo ya revisó y unió el plan en Git.
 
-00:00:03.007 --> 00:00:09.752
-Abra la vista previa y confirme en los archivos de ese commit que se retirarán Imprimir comprobante
+00:00:03.405 --> 00:00:08.802
+Abra la vista previa y confirme en los archivos de ese commit que se retirarán Imprimir
 
-00:00:09.752 --> 00:00:10.762
-y su tarea.
+00:00:08.802 --> 00:00:10.229
+comprobante y su tarea.
 
-00:00:11.160 --> 00:00:16.617
+00:00:10.700 --> 00:00:15.753
 La rama se movió mientras revisábamos, así que el tablero queda intacto.
 
-00:00:16.617 --> 00:00:22.840
-Pulse Volver a consultar, revise el nuevo commit y confírmelo solo si coincide con lo que espera.
+00:00:15.753 --> 00:00:21.287
+Pulse Volver a consultar, revise el nuevo commit y confírmelo solo si coincide con lo
 
-00:00:23.200 --> 00:00:26.393
+00:00:21.287 --> 00:00:22.003
+que espera.
+
+00:00:22.460 --> 00:00:25.816
 El tablero ya muestra el commit reconciliado.
 
-00:00:26.393 --> 00:00:27.867
-Filtre Sin sprint:
+00:00:25.816 --> 00:00:30.829
+Filtre Sin sprint: Consultar historial está sin programar, pero Renovar préstamo no
 
-00:00:27.867 --> 00:00:30.572
-Consultar historial está sin programar,
+00:00:30.829 --> 00:00:34.030
+puede iniciarse hasta que el plan levante el bloqueo.
 
-00:00:30.572 --> 00:00:35.390
-pero Renovar préstamo no puede iniciarse hasta que el plan levante el bloqueo.
+00:00:34.500 --> 00:00:39.619
+Elija un respaldo y guarde antes de pedirle a Dev que consulte cuándo va la historia
 
-00:00:35.760 --> 00:00:41.867
-Elija un respaldo y guarde antes de pedirle a Dev que consulte cuándo va la historia Registrar
+00:00:39.619 --> 00:00:40.777
+Registrar préstamo.
 
-00:00:41.867 --> 00:00:42.900
-préstamo.
+00:00:40.777 --> 00:00:46.482
+Si Codex rechaza el modelo principal o se agota su cuota, la consulta puede probar el
 
-00:00:42.900 --> 00:00:47.463
-Si Codex rechaza el modelo principal o se agota su cuota,
+00:00:46.482 --> 00:00:47.958
+respaldo una sola vez.
 
-00:00:47.463 --> 00:00:51.039
-la consulta puede probar el respaldo una sola vez.
-
-00:00:51.400 --> 00:00:57.518
+00:00:48.420 --> 00:00:53.945
 Con dos revisiones a la vez, Datos y Pruebas pueden repartirse la revisión si hay cupo.
 
-00:00:57.518 --> 00:01:03.289
-En Zona de peligro, escriba el nombre exacto del proyecto y limite la activación a dos días.
+00:00:53.945 --> 00:00:59.754
+En Zona de peligro, escriba el nombre exacto del proyecto y limite la activación a dos
 
-00:01:03.680 --> 00:01:07.314
+00:00:59.754 --> 00:01:00.092
+días.
+
+00:01:00.540 --> 00:01:04.968
 Datos ya entregó, pero Pruebas agotó sus tres intentos.
 
-00:01:07.314 --> 00:01:12.434
-Corrija primero la causa y pida otra revisión desde el pull request,
+00:01:04.968 --> 00:01:10.694
+Corrija primero la causa y pida otra revisión desde el pull request, no desde el botón
 
-00:01:12.434 --> 00:01:15.244
-no desde el botón Revisar ahora.
+00:01:10.694 --> 00:01:11.626
+Revisar ahora.
 
-00:01:15.640 --> 00:01:19.634
+00:01:12.100 --> 00:01:16.400
 Los doctores corren a nombre de Lucía porque ella activó la opción.
 
-00:01:19.634 --> 00:01:25.032
+00:01:16.400 --> 00:01:22.280
 Cada intento abre una conversación nueva, sin tomar prestada la sesión de otra persona.
 
-00:01:25.400 --> 00:01:31.646
-Revise la rama de trabajo y la base antes de confirmar el pull request del plan de devoluciones.
+00:01:22.740 --> 00:01:27.871
+Revise la rama de trabajo y la base antes de confirmar el pull request del plan de
 
-00:01:31.646 --> 00:01:34.607
-La descripción y la auditoría nombran a Lucía;
+00:01:27.871 --> 00:01:28.685
+devoluciones.
 
-00:01:34.607 --> 00:01:38.287
-GitHub puede mostrar la cuenta usada por la credencial.
+00:01:28.685 --> 00:01:34.443
+La descripción y la auditoría nombran a Lucía; GitHub puede mostrar la cuenta usada por
+
+00:01:34.443 --> 00:01:35.369
+la credencial.

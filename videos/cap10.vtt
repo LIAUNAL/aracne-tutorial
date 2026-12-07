@@ -1,66 +1,52 @@
 WEBVTT
 
-1
 00:00:03.000 --> 00:00:07.800
 Capítulo diez. Experiencia y arquitectura.
 
-2
 00:00:08.250 --> 00:00:16.171
 Con el PRD aprobado siguen dos agentes: el de experiencia, UX, y el arquitecto. Luis
 
-3
 00:00:16.171 --> 00:00:17.586
 empieza con UX.
 
-4
 00:00:18.036 --> 00:00:23.938
 UX escribe la experiencia y un prototipo navegable en HTML, para mostrárselo a la
 
-5
 00:00:23.938 --> 00:00:26.124
 biblioteca antes de construir.
 
-6
-00:00:26.574 --> 00:00:30.726
-Luis revisa el prototipo dentro de la propuesta y lo aprueba.
+00:00:26.450 --> 00:00:30.227
+Luis abre Revisar y decidir y aprueba el prototipo.
 
-7
-00:00:31.176 --> 00:00:37.572
-En la pestaña Diseño queda el prototipo, con sus pantallas, en computador, tableta o
+00:00:30.227 --> 00:00:35.495
+En Diseño, baja más allá de Diseños de Figma para ver el HTML.
 
-8
-00:00:37.572 --> 00:00:43.968
-celular. Se ve dentro del panel, aislado: no ejecuta nada de fuera ni lee la sesión.
+00:00:35.495 --> 00:00:40.214
+Prueba los tamaños de tableta y celular y abre la pantalla de devolución.
 
-9
-00:00:44.418 --> 00:00:51.092
+00:00:40.214 --> 00:00:43.046
+La vista está aislada de la sesión.
+
+00:00:43.638 --> 00:00:50.312
 Ahora el arquitecto. Diseña sobre el PRD y la experiencia, y sigue los estándares de la
 
-10
-00:00:51.092 --> 00:00:56.922
+00:00:50.312 --> 00:00:56.142
 organización. Luis le da en el mensaje las decisiones que ya tomó el equipo.
 
-11
-00:00:57.372 --> 00:01:04.280
+00:00:56.592 --> 00:01:03.500
 El arquitecto lee lo aprobado y los estándares. Cuando le falta una decisión, pregunta con
 
-12
-00:01:04.280 --> 00:01:06.660
+00:01:03.500 --> 00:01:05.880
 opciones; esta vez ya la tenía.
 
-13
-00:01:07.110 --> 00:01:13.572
+00:01:06.330 --> 00:01:12.792
 Propone la arquitectura del proyecto, con sus decisiones y la razón de cada una. Luis la
 
-14
-00:01:13.572 --> 00:01:16.950
+00:01:12.792 --> 00:01:16.170
 revisa y la aprueba: queda guardada en Aracne.
 
-15
-00:01:17.400 --> 00:01:23.398
+00:01:16.620 --> 00:01:22.618
 Como la organización no tenía estándares para esas tecnologías, también propone páginas
 
-16
-00:01:23.398 --> 00:01:28.776
+00:01:22.618 --> 00:01:27.996
 generales, que entran a Estándares para todos los proyectos. Luis las aprueba.
-
