@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Tutorial Aracne · Panel central</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%234f46e5'/%3E%3Cpath d='M16 5v22M5 16h22M8 8l16 16M8 24L24 8' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E">
 <style>
 @font-face{font-family:"Bricolage Grotesque";src:url(fonts/bricolage-grotesque-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
 @font-face{font-family:"Bricolage Grotesque";src:url(fonts/bricolage-grotesque-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
@@ -463,11 +464,13 @@ function wirePractice(c) {
 }
 
 /* ---------- navegación ---------- */
+function chapterInUrl() {
+  return DATA.findIndex(c => location.hash === '#capitulo-' + c.n);
+}
 function route(event) {
   document.body.classList.remove('presenter');
   tab = history.state?.tab || 'video';
-  const m = location.hash.match(/capitulo-(\d+)/);
-  const i = m ? DATA.findIndex((c) => c.n === +m[1]) : -1;
+  const i = chapterInUrl();
   closeMenu(false);
   if (i < 0) home(); else chapter(i);
   if (event) $('#main').focus({preventScroll:true});
@@ -490,8 +493,8 @@ document.addEventListener('keydown', (e) => {
   if ($('#side').classList.contains('open') || e.ctrlKey || e.metaKey || e.altKey || /INPUT|TEXTAREA|SELECT|VIDEO/.test(e.target.tagName)) return;
   const k = e.key;
   if (/^[0-9]$/.test(k)) { go((k === '0' ? 10 : +k) - 1); e.preventDefault(); }
-  else if (k === 'ArrowRight' || k === 'ArrowDown' && e.shiftKey) { go(cur + 1); e.preventDefault(); }
-  else if (k === 'ArrowLeft' || k === 'ArrowUp' && e.shiftKey) { cur <= 0 ? go(-1) : go(cur - 1); e.preventDefault(); }
+  else if (k === 'ArrowRight' || k === 'ArrowDown' && e.shiftKey) { go(chapterInUrl() + 1); e.preventDefault(); }
+  else if (k === 'ArrowLeft' || k === 'ArrowUp' && e.shiftKey) { go(chapterInUrl() - 1); e.preventDefault(); }
   else if (k === 'f' || k === 'F') { fullscreen(); e.preventDefault(); }
   else if (k === 'p' || k === 'P') { presenter(); e.preventDefault(); }
   else if (k === 't' || k === 'T') theme();
